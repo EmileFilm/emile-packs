@@ -80,7 +80,9 @@ function over(id, i) {
   const footage = { op: 'stack', layers: [{ op: 'clip', id: 'a', f: i }] }
   const list = packs[id].kind === 'look' ? packs[id].filters : [{ id, params: {} }]
   return list.reduce((src, f) => ({
-    op: 'filter', id: f.id, params: f.params ?? {}, seed: f.seed ?? 1234, frame: i,
+    // key and age as a filter clip's: one that remembers its last frame or
+    // follows movement (feedback, uses) is fed the frame before, from frame 0 on
+    op: 'filter', id: f.id, key: `${id}:${f.id}`, age: i, params: f.params ?? {}, seed: f.seed ?? 1234, frame: i,
     ...(f.amount != null ? { amount: f.amount } : {}), ...(f.blend ? { blend: f.blend } : {}), src
   }), footage)
 }
@@ -91,8 +93,10 @@ function filterFrame(id, i) {
   // compositor reads next
   g.drawImage(base, 0, 0, W, H)
   const x = Math.round(wipe(i) * W)
+  // Drawn on every frame, shown or not, so a filter that carries frame to
+  // frame has its history when the wipe reaches it
+  drawTree(over(id, i), { a: base })
   if (x > 0) {
-    drawTree(over(id, i), { a: base })
     g.save()
     g.beginPath()
     g.rect(0, 0, x, H)

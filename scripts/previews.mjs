@@ -8,12 +8,15 @@
 // The build (build.mjs) lists them in index.json apart from the pack's
 // files; it never draws them, so a second build changes nothing.
 //
-//   node scripts/previews.mjs [--footage <folder>] [name…] [--all] [--engine <Emile/engine>]
+//   node scripts/previews.mjs [--footage <folder>] [name…] [--all] [--engine <Emile/engine>] [--packs <repository>]
 //       the packs without a preview, or those named, or --all (a filter:
 //       wiped in from the left over its own clip, held, wiped back;
 //       a transition: once from card A, a solid colour with a big A, into
 //       card B). The footage (needed for a filter) is read from <folder> (downloaded there first
-//       when it isn't, its SHA-256 checked); never put into this repository
+//       when it isn't, its SHA-256 checked); never put into this repository.
+//       --packs: another repository's packs (the private paid ones), drawn
+//       the same way; its scripts/footage.json names, for each filter, the
+//       clip of this one it is drawn over ({ "clips": { "<filter>": "<clip>" } })
 //
 //   node scripts/previews.mjs --skill <name> --footage <folder> --out <folder outside this repository> [--model <id>]
 //       a candidate preview for an official Skill that changes the picture (kind: look): Émile's agent makes a
@@ -50,7 +53,8 @@ const { values, positionals } = parseArgs({
     subtitle: { type: 'string' },
     out: { type: 'string' },
     model: { type: 'string' },
-    engine: { type: 'string' }
+    engine: { type: 'string' },
+    packs: { type: 'string' }
   }
 })
 const fail = message => {
@@ -69,6 +73,15 @@ const { REC709, systemVideo } = await lib('lib/ffmpeg.mjs')
 // The footage, each clip downloaded into --footage when it isn't there
 // and checked against its SHA-256
 const FOOTAGE = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', 'footage.json'), 'utf8'))
+// The packs drawn: this repository's, or --packs's (its filters each on one of the clips above)
+const PACKS = values.packs ? path.resolve(values.packs) : ROOT
+if (PACKS !== ROOT) {
+  const lent = JSON.parse(fs.readFileSync(path.join(PACKS, 'scripts', 'footage.json'), 'utf8')).clips
+  for (const [name, of] of Object.entries(lent)) {
+    if (!FOOTAGE.clips[of]) fail(`${path.join(PACKS, 'scripts', 'footage.json')}: ${name} is drawn over ${of}, which scripts/footage.json has no clip for`)
+    FOOTAGE.clips[name] = FOOTAGE.clips[of]
+  }
+}
 const sha256 = file => crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex')
 async function clip(name) {
   if (!values.footage) fail('--footage <folder>: where the footage of scripts/footage.json is kept (outside this repository)')
@@ -103,7 +116,7 @@ const SUBTITLE_STILL = 0.95
 const SUBTITLE_CROP = [0.25, 0.5, 0.5, 0.5]
 
 // Every pack folder of this repository
-const packDirs = packFolders(ROOT)
+const packDirs = packFolders(PACKS)
 
 if (values.skill) await skillCandidate(values.skill)
 else if (values.subtitle) await subtitlePreviews(values.subtitle)
@@ -121,7 +134,8 @@ async function packPreviews() {
       continue
     }
     const read = f => fs.readFileSync(path.join(dir, f), 'utf8')
-    all[pack.id] = { dir, kind: pack.kind, params: pack.params, glsl: read(pack.backends.glsl), passes: (pack.passes ?? []).map(p => ({ id: p.id, scale: p.scale, glsl: read(p.glsl) })) }
+    // (feedback, uses and a pass's format as the compositor reads them: a filter that follows movement or the subject)
+    all[pack.id] = { dir, kind: pack.kind, params: pack.params, glsl: read(pack.backends.glsl), passes: (pack.passes ?? []).map(p => ({ id: p.id, scale: p.scale, glsl: read(p.glsl), ...(p.format ? { format: p.format } : {}) })), ...(pack.feedback ? { feedback: pack.feedback } : {}), ...(pack.uses ? { uses: pack.uses } : {}) }
   }
   const has = dir => fs.existsSync(path.join(dir, PREVIEW.video)) && fs.existsSync(path.join(dir, PREVIEW.still))
   const ids = Object.keys(all).filter(id => positionals.length ? positionals.includes(id) || positionals.includes(id.split('/')[1]) : values.all || !has(all[id].dir))
@@ -136,7 +150,7 @@ async function packPreviews() {
     const compositor = pathToFileURL(path.join(engine, 'core', 'compose', 'compositor.js')).href
     await page.goto(`${pathToFileURL(path.join(ROOT, 'scripts', 'previews.html')).href}?compositor=${encodeURIComponent(compositor)}`)
     await page.evaluate(`new Promise(r => { const c = () => window.ready ? r() : setTimeout(c, 20); c() })`)
-    const packs = Object.fromEntries(Object.entries(all).map(([id, p]) => [id, p.kind === 'look' ? { id, kind: 'look', filters: p.filters } : { id, kind: p.kind, params: p.params, glsl: p.glsl, passes: p.passes }]))
+    const packs = Object.fromEntries(Object.entries(all).map(([id, p]) => [id, p.kind === 'look' ? { id, kind: 'look', filters: p.filters } : { id, kind: p.kind, params: p.params, glsl: p.glsl, passes: p.passes, feedback: p.feedback, uses: p.uses }]))
     await page.evaluate(`Preview.setup(${JSON.stringify(packs)})`)
     const n = await page.evaluate('Preview.N')
     for (const id of ids) {
