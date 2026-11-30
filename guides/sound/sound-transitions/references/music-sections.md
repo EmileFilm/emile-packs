@@ -10,11 +10,11 @@ The change goes on the picture's turn, found to the frame (the landing, the reve
 
 | Part | What | Where | In Émile |
 |---|---|---|---|
-| Music 1 | the section before | up to the turn, ending on it (muffled before it, `muffle-release.md`, or full) | `generate_music` or `write_score` with `from_seconds` 0, `to_seconds` the turn |
+| Music 1 | the section before | up to the turn, ending on it (muffled before it, `muffle-release.md`, or full) | `write_score` with `from_seconds` 0, `to_seconds` the turn |
 | Riser | builds into the turn: `riser-*` (1–4 s), or `swell-*` for a calm film | ending on the turn | `place_sound` at the turn |
 | Hits | the change lands: `boom-*` (`boom-02` big, `boom-03` tight, `boom-05` soft) | on the turn | `place_sound` at the turn |
 | Impact | weight under the hit: `sub-drop-*` | on the turn | `place_sound` at the turn |
-| Music 2 | the new section, starting at full | from the turn | `generate_music` / `write_score` with `from_seconds` the turn, `to_seconds` the next change or the end |
+| Music 2 | the new section, starting at full | from the turn | `write_score` with `from_seconds` the turn, `to_seconds` the next change or the end |
 
 Each part is laid on its own track; the music around it stays.
 
@@ -22,7 +22,7 @@ The two musics may overlap by a few frames to a second: the first fading out und
 
 ## Choosing the two
 
-They should differ in what the picture's change is: soft and slow into driving and bright; sparse into full. Keep them related in key where you can (`scale` for generated music), and give the second a tempo that suits the action (110–128 for energy). Generated music follows the genre guidance in `scoring`.
+They should differ in what the picture's change is: soft and slow into driving and bright; sparse into full. Keep them related in key, and give the second a tempo that suits the action (110–128 for energy).
 
 ## The breath
 

@@ -1,50 +1,24 @@
 ---
 name: scoring
-description: How to give a film its music in Émile: when to write a score on the instrument packs and when to generate music from a prompt, how to choose a tempo the cuts land on, how to shape the music to the film's sections, voice it so it sounds good, leave room for a voice-over, and the mistakes that make film music sound cheap. Read it before write_score or generate_music.
+description: How to give a film its music in Émile: when to write a score on the instrument packs and when to take a track from the music library (music isn't generated), how to choose a tempo the cuts land on, how to shape the music to the film's sections, voice it so it sounds good, leave room for a voice-over, and the mistakes that make film music sound cheap. Read it before write_score or use_music.
 kind: tool
 ---
 
 # Scoring a film
 
-A film for a product or a company is short, and its music carries half its feeling. Good music for it is simple, follows the picture, and is never louder than what is said. This page is how to get there with Émile's two ways of making music.
+A film for a product or a company is short, and its music carries half its feeling. Good music for it is simple, follows the picture, and is never louder than what is said. This page is how to get there with the music Émile has: a score you write, a track from the library, or the person's own.
 
-The music comes after the picture: first look at the cut film and find its sections and moments (the Skill `sound-transitions`). A film whose feeling changes gets a music for each section (its `references/music-sections.md`), each written or generated for its part with `from_seconds`/`to_seconds`; every film ends on a strong sound (its `references/strong-ending.md`).
+The music comes after the picture: first look at the cut film and find its sections and moments (the Skill `sound-transitions`). A film whose feeling changes gets a music for each section (its `references/music-sections.md`), each written for its part with `from_seconds`/`to_seconds`; every film ends on a strong sound (its `references/strong-ending.md`).
 
 ## Which way
 
 - **Write a score** (`write_score`) when the film's style suits the instruments there are (`list_instruments`: piano, strings, a plucked bass, harp, mallets, an acoustic kit, cinematic percussion) — calm, elegant, cinematic, warm, thoughtful, premium. It is the better way whenever the music should **follow the cuts**: chords change on them, hits land on them, a section breathes over a pause. It costs nothing and is the same every time it is played.
-- **Generate** (`generate_music`) when the style needs sounds the instruments don't have — electronic, synth-pop, hip-hop, lo-fi, rock, a band — or the person names such a style. Its tempo holds, but its sections don't follow the cuts; lay cuts on its beats afterwards instead. Leave the seed at -1 so the prompt decides; offer another seed only when the person wants another version.
-
-### Writing the prompt
-
-The model plays what the prompt names, and little else. A prompt that names only drums and a bass gets a kick and clicks with nothing in the middle, which sounds cheap however well it is mixed.
-
-- In English: genre, then three or four instruments, then one mood word.
-- **Always name something that holds chords** (pads, Rhodes chords, strings, a synth lead or arpeggio) besides the drums and bass: that fills the middle and makes it sound produced.
-- Give each instrument a quality ("lush analog synth pads", "punchy drums", "crisp hi-hats", "arpeggiated bass").
-- Never "minimal", "sparse", "stripped-back", "simple", "lo-fi beat": the model takes them literally and leaves the track empty. For calm music, ask for soft instruments instead ("soft piano, warm pads, gentle").
-
-The genre matters most: some come out full whatever the seed, two come out empty whatever instruments are named (heard and measured, two seeds each):
-
-| Sounds good | Prompt that worked |
-|---|---|
-| cinematic | cinematic, epic strings, brass, big percussion, piano, triumphant |
-| indie pop | indie pop, jangly electric guitars, bass guitar, live drums, warm synth pads, cheerful |
-| corporate pop | corporate pop, bright acoustic guitar, piano chords, claps, light drums, inspiring |
-| tech launch | upbeat modern electronic, bright synth arpeggios, punchy kick, driving bassline, optimistic |
-| synthwave | synthwave, lush analog synth pads, punchy drums, arpeggiated bass, confident |
-| funk | funk, slap bass, wah electric guitar, brass stabs, tight drums, groovy |
-| lo-fi | lo-fi hip-hop, mellow rhodes chords, soft vinyl drums, warm bass, relaxed |
-| future bass | future bass, wide supersaw chords, vocal chops, punchy drums, sub bass, euphoric |
-| trap | trap, dark synth pads, booming 808 bass, rolling hi-hats, snappy snare, confident |
-| house, rock, ambient, electro pop, hip-hop, drum and bass | the same shape: genre, three or four instruments with a quality each, a mood |
-
-**Avoid techno and deep house**: they come out as a kick and clicks with nothing in the middle, even with pads named. When the person asks for one, use the nearest full genre (techno → tech launch or synthwave; deep house → house) and say so in your reply.
+- **A track from the library** when the style needs sounds the instruments don't have (electronic, synth-pop, hip-hop, lo-fi, rock, a band) or the person names such a style. Émile doesn't generate music: `search_music` searches Openverse for music a commercial film may use (a few English words: a genre, an instrument, a mood; its catalogue is small, so try two or three; words that find many: technology, inspiring, upbeat, happy, cinematic, epic, emotional, documentary, travel, energetic, piano, ambient, relaxing, lounge, jazz, electronic, rock, funk, hip hop, classical, suspense, dark, christmas; "corporate", "indie", "synthwave" find almost none), then `use_music` lays the one you choose over the film or a part of it and gives its beats. You know a track only by its title, genres and length, not how it sounds: say which you chose and that the person can hear others and swap it on Studio's **Free music** shelf. A CC BY track must be credited: give the person its sentence. When nothing fits, say so and offer a score, or a track of their own (dragged in).
 - **The person's own music** always wins: if they gave a track, use it and don't make another.
 
 ## Tempo: let the cuts choose it
 
-**A film with a tempo already** (`read_timeline` says "Tempo 120 BPM"): that is the tempo. Its picture was cut and animated on that beat from 0 s, so don't search for another: write the score at it, or generate with `bpm` 0 (the film's is used). Every cut and every arrival is then on a beat or a half beat, and the accents go on them.
+**A film with a tempo already** (`read_timeline` says "Tempo 120 BPM"): that is the tempo. Its picture was cut and animated on that beat from 0 s, so don't search for another: write the score at it. Every cut and every arrival is then on a beat or a half beat, and the accents go on them.
 
 The film's cuts are given to `score()` in seconds. Choose the tempo so that most cuts fall on a beat (or on the "and" between two):
 
