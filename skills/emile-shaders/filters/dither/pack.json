@@ -1,7 +1,7 @@
 {
   "id": "emile/dither",
   "kind": "filter",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": {
     "en": "Dither",
     "zh-CN": "抖动"

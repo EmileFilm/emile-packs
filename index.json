@@ -1,7 +1,7 @@
 {
  "format": 1,
- "tag": "v1.2.10",
- "published": "2026-11-22T09:26:54.531Z",
+ "tag": "v1.2.11",
+ "published": "2026-11-30T13:10:18.386Z",
  "contract": 4,
  "packs": [
   {
@@ -2322,7 +2322,7 @@
   {
    "id": "emile/dither",
    "folder": "emile/filters/dither/",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "kind": "filter",
    "category": "texture",
    "title": {
@@ -2412,12 +2412,12 @@
     {
      "path": "pack.json",
      "bytes": 1431,
-     "sha256": "1fbcd784d51a87a28935ef7d1cc8f9bd077ca667eb0f7fad563e9fddd0d09441"
+     "sha256": "a902d4c45a91b89e3179bbc7104bbfe622596565a5f212bc729f9dc0adcc2a8c"
     },
     {
      "path": "shader.glsl",
-     "bytes": 1625,
-     "sha256": "caa961d5aef6b7b0bb9fcd20e7e8dd2af9a702a9b3b528763b02a7a951a9e2f8"
+     "bytes": 1821,
+     "sha256": "13faf586b2bd47bbb39b1feba1870303ecda377b1f6126b64b7d79e84ba86f66"
     }
    ]
   },
@@ -7674,16 +7674,16 @@
    "name": "scoring",
    "folder": "guides/music/scoring/",
    "title": "Scoring a film",
-   "description": "How to give a film its music in Émile: when to write a score on the instrument packs and when to generate music from a prompt, how to choose a tempo the cuts land on, how to shape the music to the film's sections, voice it so it sounds good, leave room for a voice-over, and the mistakes that make film music sound cheap. Read it before write_score or generate_music.",
+   "description": "How to give a film its music in Émile: when to write a score on the instrument packs and when to take a track from the music library (music isn't generated), how to choose a tempo the cuts land on, how to shape the music to the film's sections, voice it so it sounds good, leave room for a voice-over, and the mistakes that make film music sound cheap. Read it before write_score or use_music.",
    "kind": "tool",
    "licence": "MIT",
-   "digest": "96645dd7349de51a660fa690f60b09727b42dd60748986190847c581606bcc4a",
+   "digest": "c98f80a9c4f86ddc3b01d53c2bdf2e266c3f60fc5bc44eb80d60388c267ac19a",
    "preview": null,
    "files": [
     {
      "path": "SKILL.md",
-     "bytes": 9907,
-     "sha256": "67a372f23cba444f949a60ba786092f274431ea445fc61b4a44f4b0a8e20802d"
+     "bytes": 8353,
+     "sha256": "88eaaaf7c0591b0cb995ebdc4733ed258c9c0878944f63dd87ad830639e26152"
     }
    ]
   },
@@ -7694,13 +7694,13 @@
    "description": "How a film's sound follows its picture's feeling, as an editor does it: look at the cut film first, find its sections and its moments (the leap, the landing, the reveal, the end), mark them on the timeline with a suggested recipe, then choose few and simple moves (a muffle released on the moment, a place's sound carried across a cut, a new music for a new section with a rise and a hit, a strong last sound, a sound match cut). Read before laying any music or sound on a film, and whenever the person asks for its sound to be \"better\", \"more cinematic\" or \"like an ad\".",
    "kind": "tool",
    "licence": "MIT",
-   "digest": "149f85892acdfd4b4df4e87c25d6f506924b585269463f5f7e6b4c52bac34d78",
+   "digest": "df85afe9eb56f357306e35b6a94c5b5784e76dcef193b2588db2fbf0882a1267",
    "preview": null,
    "files": [
     {
      "path": "SKILL.md",
-     "bytes": 9884,
-     "sha256": "401f4d710c3a07d62e974abf312cb79cc05fba5e4c62a3f6c50292902c931aad"
+     "bytes": 9816,
+     "sha256": "01d9aa232c698824dbffb7267e236f3d551ad2b397ee00290a757bde8660489b"
     },
     {
      "path": "references/ambience-carry.md",
@@ -7719,8 +7719,8 @@
     },
     {
      "path": "references/music-sections.md",
-     "bytes": 2367,
-     "sha256": "feff60885a6cec2c511a494531dd6beb960e351c09f496c470e62d34be38ceba"
+     "bytes": 2227,
+     "sha256": "4e6ea7e83171af342c974dbab642168ba862c80471403c5244e43f903ca46e74"
     },
     {
      "path": "references/strong-ending.md",
