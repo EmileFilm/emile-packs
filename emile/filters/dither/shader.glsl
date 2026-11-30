@@ -4,7 +4,8 @@
 // 8 × 8 Bayer matrix, the crisp weave of early computer screens. grain:
 // a random threshold after a hard contrast, the sandy edge of a stencil
 // or a photocopy. Nothing moves. size is in pixels of a frame 1080 pixels
-// on its short side, rounded to whole pixels so every square is square.
+// on its short side, rounded to whole pixels so every square is square
+// (the same whole number on every GPU).
 
 float ditherHash(vec2 p) {
   vec3 q = fract(vec3(p.xyx) * vec3(0.1031, 0.1030, 0.0973));
@@ -24,7 +25,9 @@ float ditherBayer8(vec2 a) {
 
 vec4 filterColor(vec2 uv) {
   vec4 here = getColor(uv);
-  float cell = max(1.0, floor(p_size * min(resolution.x, resolution.y) / 1080.0 + 0.5));
+  // (a hair over the half: a size that comes out exactly on .5 rounds up
+  // on every GPU, where a division by a reciprocal makes it 1.9999999 on some)
+  float cell = max(1.0, floor(p_size * min(resolution.x, resolution.y) / 1080.0 + 0.501));
   vec2 g = floor(uv * resolution / cell);
   vec4 s = getColor((g + 0.5) * cell / resolution);
   float tone = s.a > 0.0 ? dot(s.rgb, vec3(0.2126, 0.7152, 0.0722)) / s.a : 1.0;
