@@ -1,0 +1,117 @@
+{
+  "id": "emile/100style-legsapart",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "100STYLE · Legs Apart",
+    "zh-CN": "100STYLE · 腿伸直、分得很开"
+  },
+  "description": {
+    "en": "One way of moving, walked, run and stood in: Legs relatively straight wide apart",
+    "zh-CN": "一种走法，走、跑与站着的样子：腿伸直、分得很开"
+  },
+  "params": [],
+  "action": {
+    "format": "bvh",
+    "skeleton": "100style",
+    "clips": [
+      {
+        "id": "walk-forward",
+        "name": "LegsApart_FW",
+        "file": "walk-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Legs relatively straight wide apart, walking forward",
+          "zh-CN": "腿伸直、分得很开，向前走"
+        }
+      },
+      {
+        "id": "walk-backward",
+        "name": "LegsApart_BW",
+        "file": "walk-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Legs relatively straight wide apart, walking backward",
+          "zh-CN": "腿伸直、分得很开，倒着走"
+        }
+      },
+      {
+        "id": "walk-sideways",
+        "name": "LegsApart_SW",
+        "file": "walk-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Legs relatively straight wide apart, walking sideways",
+          "zh-CN": "腿伸直、分得很开，横着走"
+        }
+      },
+      {
+        "id": "run-forward",
+        "name": "LegsApart_FR",
+        "file": "run-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Legs relatively straight wide apart, running forward",
+          "zh-CN": "腿伸直、分得很开，向前跑"
+        }
+      },
+      {
+        "id": "run-backward",
+        "name": "LegsApart_BR",
+        "file": "run-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Legs relatively straight wide apart, running backward",
+          "zh-CN": "腿伸直、分得很开，倒着跑"
+        }
+      },
+      {
+        "id": "run-sideways",
+        "name": "LegsApart_SR",
+        "file": "run-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Legs relatively straight wide apart, running sideways",
+          "zh-CN": "腿伸直、分得很开，横着跑"
+        }
+      },
+      {
+        "id": "idle",
+        "name": "LegsApart_ID",
+        "file": "idle.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Legs relatively straight wide apart, standing in place",
+          "zh-CN": "腿伸直、分得很开，原地站着"
+        }
+      },
+      {
+        "id": "changes",
+        "name": "LegsApart_TR1",
+        "file": "changes.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Legs relatively straight wide apart, changing pace and direction",
+          "zh-CN": "腿伸直、分得很开，变速、转向"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The 100STYLE Dataset - Ian Mason",
+      "url": "https://www.ianxmason.com/100style/",
+      "licence": "CC-BY-4.0"
+    }
+  ],
+  "licence": "CC-BY-4.0",
+  "publisher": "emile"
+}

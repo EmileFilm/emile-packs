@@ -1,0 +1,117 @@
+{
+  "id": "emile/100style-proud",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "100STYLE · Proud",
+    "zh-CN": "100STYLE · 挺直腰，胳膊像齐步但幅度小"
+  },
+  "description": {
+    "en": "One way of moving, walked, run and stood in: Straight back arms move as if marching to a lesser degree",
+    "zh-CN": "一种走法，走、跑与站着的样子：挺直腰，胳膊像齐步但幅度小"
+  },
+  "params": [],
+  "action": {
+    "format": "bvh",
+    "skeleton": "100style",
+    "clips": [
+      {
+        "id": "walk-forward",
+        "name": "Proud_FW",
+        "file": "walk-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Straight back arms move as if marching to a lesser degree, walking forward",
+          "zh-CN": "挺直腰，胳膊像齐步但幅度小，向前走"
+        }
+      },
+      {
+        "id": "walk-backward",
+        "name": "Proud_BW",
+        "file": "walk-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Straight back arms move as if marching to a lesser degree, walking backward",
+          "zh-CN": "挺直腰，胳膊像齐步但幅度小，倒着走"
+        }
+      },
+      {
+        "id": "walk-sideways",
+        "name": "Proud_SW",
+        "file": "walk-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Straight back arms move as if marching to a lesser degree, walking sideways",
+          "zh-CN": "挺直腰，胳膊像齐步但幅度小，横着走"
+        }
+      },
+      {
+        "id": "run-forward",
+        "name": "Proud_FR",
+        "file": "run-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Straight back arms move as if marching to a lesser degree, running forward",
+          "zh-CN": "挺直腰，胳膊像齐步但幅度小，向前跑"
+        }
+      },
+      {
+        "id": "run-backward",
+        "name": "Proud_BR",
+        "file": "run-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Straight back arms move as if marching to a lesser degree, running backward",
+          "zh-CN": "挺直腰，胳膊像齐步但幅度小，倒着跑"
+        }
+      },
+      {
+        "id": "run-sideways",
+        "name": "Proud_SR",
+        "file": "run-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Straight back arms move as if marching to a lesser degree, running sideways",
+          "zh-CN": "挺直腰，胳膊像齐步但幅度小，横着跑"
+        }
+      },
+      {
+        "id": "idle",
+        "name": "Proud_ID",
+        "file": "idle.bvh",
+        "seconds": 7.367,
+        "loop": false,
+        "words": {
+          "en": "Straight back arms move as if marching to a lesser degree, standing in place",
+          "zh-CN": "挺直腰，胳膊像齐步但幅度小，原地站着"
+        }
+      },
+      {
+        "id": "changes",
+        "name": "Proud_TR1",
+        "file": "changes.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Straight back arms move as if marching to a lesser degree, changing pace and direction",
+          "zh-CN": "挺直腰，胳膊像齐步但幅度小，变速、转向"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The 100STYLE Dataset - Ian Mason",
+      "url": "https://www.ianxmason.com/100style/",
+      "licence": "CC-BY-4.0"
+    }
+  ],
+  "licence": "CC-BY-4.0",
+  "publisher": "emile"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "emile/100style-march",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "100STYLE · March",
+    "zh-CN": "100STYLE · 高抬腿，屈肘摆臂，齐步走"
+  },
+  "description": {
+    "en": "One way of moving, walked, run and stood in: High knees swing arms at elbows",
+    "zh-CN": "一种走法，走、跑与站着的样子：高抬腿，屈肘摆臂，齐步走"
+  },
+  "params": [],
+  "action": {
+    "format": "bvh",
+    "skeleton": "100style",
+    "clips": [
+      {
+        "id": "walk-forward",
+        "name": "March_FW",
+        "file": "walk-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "High knees swing arms at elbows, walking forward",
+          "zh-CN": "高抬腿，屈肘摆臂，齐步走，向前走"
+        }
+      },
+      {
+        "id": "walk-backward",
+        "name": "March_BW",
+        "file": "walk-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "High knees swing arms at elbows, walking backward",
+          "zh-CN": "高抬腿，屈肘摆臂，齐步走，倒着走"
+        }
+      },
+      {
+        "id": "walk-sideways",
+        "name": "March_SW",
+        "file": "walk-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "High knees swing arms at elbows, walking sideways",
+          "zh-CN": "高抬腿，屈肘摆臂，齐步走，横着走"
+        }
+      },
+      {
+        "id": "run-forward",
+        "name": "March_FR",
+        "file": "run-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "High knees swing arms at elbows, running forward",
+          "zh-CN": "高抬腿，屈肘摆臂，齐步走，向前跑"
+        }
+      },
+      {
+        "id": "run-backward",
+        "name": "March_BR",
+        "file": "run-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "High knees swing arms at elbows, running backward",
+          "zh-CN": "高抬腿，屈肘摆臂，齐步走，倒着跑"
+        }
+      },
+      {
+        "id": "run-sideways",
+        "name": "March_SR",
+        "file": "run-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "High knees swing arms at elbows, running sideways",
+          "zh-CN": "高抬腿，屈肘摆臂，齐步走，横着跑"
+        }
+      },
+      {
+        "id": "idle",
+        "name": "March_ID",
+        "file": "idle.bvh",
+        "seconds": 10.1,
+        "loop": false,
+        "words": {
+          "en": "High knees swing arms at elbows, standing in place",
+          "zh-CN": "高抬腿，屈肘摆臂，齐步走，原地站着"
+        }
+      },
+      {
+        "id": "changes",
+        "name": "March_TR1",
+        "file": "changes.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "High knees swing arms at elbows, changing pace and direction",
+          "zh-CN": "高抬腿，屈肘摆臂，齐步走，变速、转向"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The 100STYLE Dataset - Ian Mason",
+      "url": "https://www.ianxmason.com/100style/",
+      "licence": "CC-BY-4.0"
+    }
+  ],
+  "licence": "CC-BY-4.0",
+  "publisher": "emile"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "emile/kaykit-large-movement",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "KayKit · heavy figure, walk and run",
+    "zh-CN": "KayKit · 壮汉 · 走与跑"
+  },
+  "description": {
+    "en": "A heavy figure walking and running, in place",
+    "zh-CN": "壮汉走与跑，原地"
+  },
+  "params": [],
+  "action": {
+    "format": "gltf",
+    "skeleton": "kaykit",
+    "file": "kaykit-large-movement.glb",
+    "clips": [
+      {
+        "id": "running-a",
+        "name": "Running_A",
+        "seconds": 1.067,
+        "loop": true,
+        "words": {
+          "en": "Runs (in place)",
+          "zh-CN": "跑（原地）"
+        }
+      },
+      {
+        "id": "walking-a",
+        "name": "Walking_A",
+        "seconds": 1.067,
+        "loop": true,
+        "words": {
+          "en": "Walks (in place)",
+          "zh-CN": "走（原地）"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kay Lousberg, KayKit: Character Animations 1.1",
+      "url": "https://kaylousberg.itch.io/kaykit-character-animations",
+      "licence": "CC0-1.0"
+    }
+  ],
+  "licence": "CC0-1.0",
+  "publisher": "emile"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "emile/100style-teapot",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "100STYLE · Teapot",
+    "zh-CN": "100STYLE · 一手叉腰，一手举起，像茶壶"
+  },
+  "description": {
+    "en": "One way of moving, walked, run and stood in: One arm on hip other arm raised",
+    "zh-CN": "一种走法，走、跑与站着的样子：一手叉腰，一手举起，像茶壶"
+  },
+  "params": [],
+  "action": {
+    "format": "bvh",
+    "skeleton": "100style",
+    "clips": [
+      {
+        "id": "walk-forward",
+        "name": "Teapot_FW",
+        "file": "walk-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "One arm on hip other arm raised, walking forward",
+          "zh-CN": "一手叉腰，一手举起，像茶壶，向前走"
+        }
+      },
+      {
+        "id": "walk-backward",
+        "name": "Teapot_BW",
+        "file": "walk-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "One arm on hip other arm raised, walking backward",
+          "zh-CN": "一手叉腰，一手举起，像茶壶，倒着走"
+        }
+      },
+      {
+        "id": "walk-sideways",
+        "name": "Teapot_SW",
+        "file": "walk-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "One arm on hip other arm raised, walking sideways",
+          "zh-CN": "一手叉腰，一手举起，像茶壶，横着走"
+        }
+      },
+      {
+        "id": "run-forward",
+        "name": "Teapot_FR",
+        "file": "run-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "One arm on hip other arm raised, running forward",
+          "zh-CN": "一手叉腰，一手举起，像茶壶，向前跑"
+        }
+      },
+      {
+        "id": "run-backward",
+        "name": "Teapot_BR",
+        "file": "run-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "One arm on hip other arm raised, running backward",
+          "zh-CN": "一手叉腰，一手举起，像茶壶，倒着跑"
+        }
+      },
+      {
+        "id": "run-sideways",
+        "name": "Teapot_SR",
+        "file": "run-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "One arm on hip other arm raised, running sideways",
+          "zh-CN": "一手叉腰，一手举起，像茶壶，横着跑"
+        }
+      },
+      {
+        "id": "idle",
+        "name": "Teapot_ID",
+        "file": "idle.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "One arm on hip other arm raised, standing in place",
+          "zh-CN": "一手叉腰，一手举起，像茶壶，原地站着"
+        }
+      },
+      {
+        "id": "changes",
+        "name": "Teapot_TR1",
+        "file": "changes.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "One arm on hip other arm raised, changing pace and direction",
+          "zh-CN": "一手叉腰，一手举起，像茶壶，变速、转向"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The 100STYLE Dataset - Ian Mason",
+      "url": "https://www.ianxmason.com/100style/",
+      "licence": "CC-BY-4.0"
+    }
+  ],
+  "licence": "CC-BY-4.0",
+  "publisher": "emile"
+}

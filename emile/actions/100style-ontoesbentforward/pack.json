@@ -1,0 +1,117 @@
+{
+  "id": "emile/100style-ontoesbentforward",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "100STYLE · On Toes Bent Forward",
+    "zh-CN": "100STYLE · 踮脚、上身前倾"
+  },
+  "description": {
+    "en": "One way of moving, walked, run and stood in: As bent forward style but on tip toes",
+    "zh-CN": "一种走法，走、跑与站着的样子：踮脚、上身前倾"
+  },
+  "params": [],
+  "action": {
+    "format": "bvh",
+    "skeleton": "100style",
+    "clips": [
+      {
+        "id": "walk-forward",
+        "name": "OnToesBentForward_FW",
+        "file": "walk-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "As bent forward style but on tip toes, walking forward",
+          "zh-CN": "踮脚、上身前倾，向前走"
+        }
+      },
+      {
+        "id": "walk-backward",
+        "name": "OnToesBentForward_BW",
+        "file": "walk-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "As bent forward style but on tip toes, walking backward",
+          "zh-CN": "踮脚、上身前倾，倒着走"
+        }
+      },
+      {
+        "id": "walk-sideways",
+        "name": "OnToesBentForward_SW",
+        "file": "walk-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "As bent forward style but on tip toes, walking sideways",
+          "zh-CN": "踮脚、上身前倾，横着走"
+        }
+      },
+      {
+        "id": "run-forward",
+        "name": "OnToesBentForward_FR",
+        "file": "run-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "As bent forward style but on tip toes, running forward",
+          "zh-CN": "踮脚、上身前倾，向前跑"
+        }
+      },
+      {
+        "id": "run-backward",
+        "name": "OnToesBentForward_BR",
+        "file": "run-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "As bent forward style but on tip toes, running backward",
+          "zh-CN": "踮脚、上身前倾，倒着跑"
+        }
+      },
+      {
+        "id": "run-sideways",
+        "name": "OnToesBentForward_SR",
+        "file": "run-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "As bent forward style but on tip toes, running sideways",
+          "zh-CN": "踮脚、上身前倾，横着跑"
+        }
+      },
+      {
+        "id": "idle",
+        "name": "OnToesBentForward_ID",
+        "file": "idle.bvh",
+        "seconds": 9.9,
+        "loop": false,
+        "words": {
+          "en": "As bent forward style but on tip toes, standing in place",
+          "zh-CN": "踮脚、上身前倾，原地站着"
+        }
+      },
+      {
+        "id": "changes",
+        "name": "OnToesBentForward_TR1",
+        "file": "changes.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "As bent forward style but on tip toes, changing pace and direction",
+          "zh-CN": "踮脚、上身前倾，变速、转向"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The 100STYLE Dataset - Ian Mason",
+      "url": "https://www.ianxmason.com/100style/",
+      "licence": "CC-BY-4.0"
+    }
+  ],
+  "licence": "CC-BY-4.0",
+  "publisher": "emile"
+}

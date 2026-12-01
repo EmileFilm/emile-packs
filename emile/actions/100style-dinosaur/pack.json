@@ -1,0 +1,117 @@
+{
+  "id": "emile/100style-dinosaur",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "100STYLE · Dinosaur",
+    "zh-CN": "100STYLE · 像霸王龙，胳膊缩在身前"
+  },
+  "description": {
+    "en": "One way of moving, walked, run and stood in: Like a t-rex arms close to body dinosaur posture",
+    "zh-CN": "一种走法，走、跑与站着的样子：像霸王龙，胳膊缩在身前"
+  },
+  "params": [],
+  "action": {
+    "format": "bvh",
+    "skeleton": "100style",
+    "clips": [
+      {
+        "id": "walk-forward",
+        "name": "Dinosaur_FW",
+        "file": "walk-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Like a t-rex arms close to body dinosaur posture, walking forward",
+          "zh-CN": "像霸王龙，胳膊缩在身前，向前走"
+        }
+      },
+      {
+        "id": "walk-backward",
+        "name": "Dinosaur_BW",
+        "file": "walk-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Like a t-rex arms close to body dinosaur posture, walking backward",
+          "zh-CN": "像霸王龙，胳膊缩在身前，倒着走"
+        }
+      },
+      {
+        "id": "walk-sideways",
+        "name": "Dinosaur_SW",
+        "file": "walk-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Like a t-rex arms close to body dinosaur posture, walking sideways",
+          "zh-CN": "像霸王龙，胳膊缩在身前，横着走"
+        }
+      },
+      {
+        "id": "run-forward",
+        "name": "Dinosaur_FR",
+        "file": "run-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Like a t-rex arms close to body dinosaur posture, running forward",
+          "zh-CN": "像霸王龙，胳膊缩在身前，向前跑"
+        }
+      },
+      {
+        "id": "run-backward",
+        "name": "Dinosaur_BR",
+        "file": "run-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Like a t-rex arms close to body dinosaur posture, running backward",
+          "zh-CN": "像霸王龙，胳膊缩在身前，倒着跑"
+        }
+      },
+      {
+        "id": "run-sideways",
+        "name": "Dinosaur_SR",
+        "file": "run-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Like a t-rex arms close to body dinosaur posture, running sideways",
+          "zh-CN": "像霸王龙，胳膊缩在身前，横着跑"
+        }
+      },
+      {
+        "id": "idle",
+        "name": "Dinosaur_ID",
+        "file": "idle.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Like a t-rex arms close to body dinosaur posture, standing in place",
+          "zh-CN": "像霸王龙，胳膊缩在身前，原地站着"
+        }
+      },
+      {
+        "id": "changes",
+        "name": "Dinosaur_TR1",
+        "file": "changes.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Like a t-rex arms close to body dinosaur posture, changing pace and direction",
+          "zh-CN": "像霸王龙，胳膊缩在身前，变速、转向"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The 100STYLE Dataset - Ian Mason",
+      "url": "https://www.ianxmason.com/100style/",
+      "licence": "CC-BY-4.0"
+    }
+  ],
+  "licence": "CC-BY-4.0",
+  "publisher": "emile"
+}

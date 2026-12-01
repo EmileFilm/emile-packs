@@ -11,6 +11,7 @@
   <img src="https://img.shields.io/badge/transitions-4-orange" alt="4 transitions">
   <img src="https://img.shields.io/badge/instruments-9-orange" alt="9 instruments">
   <img src="https://img.shields.io/badge/sounds-112-orange" alt="112 sounds">
+  <img src="https://img.shields.io/badge/actions-1045-orange" alt="1045 actions">
   <img src="https://img.shields.io/badge/WebGL2-Chrome%20%26%20WebKit-informational" alt="WebGL2 in Chrome and WebKit">
 </p>
 
@@ -34,6 +35,7 @@ One kind of part per section; more kinds will come, each a section of its own.
 | Looks | 3 looks: a named set of filters with their values (`emile/looks/`: pink phosphor, receipt, direct flash finish) | each pack's `SKILL.md` | laid at once, each filter a filter clip on its own track |
 | [Sounds](#sounds) | 112 sound effects, 8 for each kind of moment, CC0 WAV, each marked with the moment it goes on | [`skills/emile-sounds`](skills/emile-sounds/SKILL.md) | an effect clip at the moment it is heard |
 | [Instruments](#instruments) | 9 sampled instruments (SFZ over CC0 samples) | — (they need an SFZ player; the samples are a release asset) | the film's music, written as a score and played on them |
+| [Actions](#actions) | 1,045 motions for a 3D figure in 115 sets: KayKit and Quaternius (CC0, glTF), 100STYLE's hundred ways of walking (CC BY 4.0, BVH); each with a sentence in English and Chinese | — (any BVH or glTF reader; the motion files are a release asset) | a figure in a 3D clip walks, sits, waves, fights as one of them (code2film now; Émile's 3D clips to come) |
 | [Reference Skills](#reference-skills) | Guides an AI reads before it chooses: scoring, sound across a cut, choosing filters, looking things up, subtitle styles | [`guides/`](guides) | read by Émile's AI with the task they belong to |
 
 ### Where things are
@@ -42,7 +44,7 @@ One kind of part per section; more kinds will come, each a section of its own.
 |---|---|
 | Something to install in your own agent | [`skills/`](skills): each folder is a Skill, copied away whole (`emile-shaders`, `emile-sounds`) |
 | How Émile's AI chooses and uses the parts | [`guides/`](guides), by subject: [`filters/`](guides/filters), [`music/`](guides/music), [`sound/`](guides/sound), [`subtitles/`](guides/subtitles), [`editing/`](guides/editing), [`research/`](guides/research) |
-| The parts themselves | [`emile/`](emile), by kind: [`filters/`](emile/filters), [`transitions/`](emile/transitions), [`sounds/`](emile/sounds), [`instruments/`](emile/instruments) |
+| The parts themselves | [`emile/`](emile), by kind: [`filters/`](emile/filters), [`transitions/`](emile/transitions), [`sounds/`](emile/sounds), [`instruments/`](emile/instruments), [`actions/`](emile/actions) |
 
 Everything is listed in a signed `index.json`; Émile downloads a part the first time a film uses it and checks every file against the index.
 
@@ -181,6 +183,20 @@ A film's music in Émile is made one of two ways, both on the Mac: written as a 
 
 Any SFZ player plays them (Émile uses [sfizz](https://github.com/sfztools/sfizz)): unpack an instrument's samples asset into its folder, beside its `instrument.sfz`.
 
+## Actions
+
+Recorded and hand-made motion for a figure in a 3D scene: one pack a set (`emile/actions/<name>/pack.json`), each action named `<pack id>:<clip id>` and said in a sentence in English and Chinese: what it is, where it goes and how far, what the scene must have (a seat, a step). The sentence is what an AI chooses by. The motion files are a release asset (`<publisher>-<name>-<version>-motion.zip` on [`assets`](https://github.com/EmileFilm/emile-packs/releases/tag/assets)), not in the repository; BVH at 30 frames a second, without the T-pose a recording opens on; glTF as it came.
+
+| Packs | Actions | From | Licence |
+|---|---|---|---|
+| `emile/kaykit-*` (13 sets: everyday, moving, melee, ranged, tools, the undead, the large rig's) | 151 | [KayKit: Character Animations](https://kaylousberg.itch.io/kaykit-character-animations) | CC0 |
+| `emile/quaternius-everyday`, `emile/quaternius-work-and-fight` | 84 | [Quaternius Universal Animation Library](https://quaternius.itch.io/universal-animation-library) (Standard, with root motion) | CC0 |
+| `emile/100style-*` (100 ways of walking, one set each: forwards, backwards, sideways, running, standing, turning) | 810 | [100STYLE](https://www.ianxmason.com/100style/) (Ian Mason et al.), the first 12 s of each clean take | CC BY 4.0: a film that uses one credits "The 100STYLE Dataset - Ian Mason" |
+
+KayKit's walks and runs stay in place (made for games); Quaternius' and 100STYLE's go where they went. The CMU motion capture library (2,716 actions, cut by an AI looking at each take, from 2,546 takes) is made but held back until its terms of use are confirmed.
+
+code2film (in the Émile repository, to be published on its own) plays them on its mannequin or any figure with VRM's bone names, whatever the recording's skeleton (`code2film actions search 坐下 --packs=<this repository>` finds them by their words). [`scripts/actions.mjs`](scripts/actions.mjs) makes the packs from the libraries as downloaded ([`scripts/actions.json`](scripts/actions.json): what each animation is, the CMU cuts and their words); [`scripts/actions-look.mjs`](scripts/actions-look.mjs) draws what the AI looked at to cut them.
+
 ## Reference Skills
 
 Guides Émile's AI reads before it chooses, written for an AI and readable by any agent: [`sound-transitions`](guides/sound/sound-transitions/SKILL.md) (a film's sound following its picture's feeling, as editors do it: look at the cut film first, find its sections and moments, then a checklist of the few moves the picture asks for), with a page for each move in its `references/`: [`muffle-release`](guides/sound/sound-transitions/references/muffle-release.md) (muffled before the jump, opened on it), [`ambience-carry`](guides/sound/sound-transitions/references/ambience-carry.md) (a place's sound carried across a cut), [`music-sections`](guides/sound/sound-transitions/references/music-sections.md) (a music for each section, handed over with a riser and a hit), [`strong-ending`](guides/sound/sound-transitions/references/strong-ending.md), [`match-cut`](guides/sound/sound-transitions/references/match-cut.md); [`scoring`](guides/music/scoring/SKILL.md) (a film's music: score or generate, tempo from the cuts, voicing, and which genres to prompt for), [`choosing-filters`](guides/filters/choosing-filters/SKILL.md) (which filter for which moment and kind of film), [`research`](guides/research/SKILL.md) (looking things up: what to search, which pages to trust, how to check a number), and the subtitle styles (`guides/subtitles/subtitle-<style>/`, each with an example page).
@@ -314,4 +330,4 @@ The check compiles every shader with WebGL2 in Chrome and in the Mac's WebKit, s
 
 ## Licence
 
-The shaders, guides and scripts: MIT (see `LICENSE`). The sounds and the instruments' samples: CC0, as their sources released them (each pack's `sources`). Every shader, name and parameter here is written for Émile; none copies another product's code, presets or examples. The portrait in the previews is by [Studio Urbano](https://www.pexels.com/@studio-urbano-922916462/) on [Pexels](https://www.pexels.com/photo/portrait-of-brunette-woman-in-a-forest-20001072/), under the Pexels License; the other pictures are drawn by `scripts/pictures.js`. Each filter's `preview.mp4` and `preview.jpg` are drawn over a Pexels clip under the Pexels License, [by cottonbro studio](https://www.pexels.com/video/6263195/) (`scripts/footage.json`).
+The shaders, guides and scripts: MIT (see `LICENSE`). The sounds, the instruments' samples and the KayKit and Quaternius actions: CC0, as their sources released them; the 100STYLE actions: CC BY 4.0 (each pack's `sources`). Every shader, name and parameter here is written for Émile; none copies another product's code, presets or examples. The portrait in the previews is by [Studio Urbano](https://www.pexels.com/@studio-urbano-922916462/) on [Pexels](https://www.pexels.com/photo/portrait-of-brunette-woman-in-a-forest-20001072/), under the Pexels License; the other pictures are drawn by `scripts/pictures.js`. Each filter's `preview.mp4` and `preview.jpg` are drawn over a Pexels clip under the Pexels License, [by cottonbro studio](https://www.pexels.com/video/6263195/) (`scripts/footage.json`).

@@ -1,0 +1,117 @@
+{
+  "id": "emile/100style-gracefularms",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "100STYLE · Graceful Arms",
+    "zh-CN": "100STYLE · 一臂横在胸前，一臂伸展，挺拔地走"
+  },
+  "description": {
+    "en": "One way of moving, walked, run and stood in: One arm across chest the other extended walk tall",
+    "zh-CN": "一种走法，走、跑与站着的样子：一臂横在胸前，一臂伸展，挺拔地走"
+  },
+  "params": [],
+  "action": {
+    "format": "bvh",
+    "skeleton": "100style",
+    "clips": [
+      {
+        "id": "walk-forward",
+        "name": "GracefulArms_FW",
+        "file": "walk-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "One arm across chest the other extended walk tall, walking forward",
+          "zh-CN": "一臂横在胸前，一臂伸展，挺拔地走，向前走"
+        }
+      },
+      {
+        "id": "walk-backward",
+        "name": "GracefulArms_BW",
+        "file": "walk-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "One arm across chest the other extended walk tall, walking backward",
+          "zh-CN": "一臂横在胸前，一臂伸展，挺拔地走，倒着走"
+        }
+      },
+      {
+        "id": "walk-sideways",
+        "name": "GracefulArms_SW",
+        "file": "walk-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "One arm across chest the other extended walk tall, walking sideways",
+          "zh-CN": "一臂横在胸前，一臂伸展，挺拔地走，横着走"
+        }
+      },
+      {
+        "id": "run-forward",
+        "name": "GracefulArms_FR",
+        "file": "run-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "One arm across chest the other extended walk tall, running forward",
+          "zh-CN": "一臂横在胸前，一臂伸展，挺拔地走，向前跑"
+        }
+      },
+      {
+        "id": "run-backward",
+        "name": "GracefulArms_BR",
+        "file": "run-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "One arm across chest the other extended walk tall, running backward",
+          "zh-CN": "一臂横在胸前，一臂伸展，挺拔地走，倒着跑"
+        }
+      },
+      {
+        "id": "run-sideways",
+        "name": "GracefulArms_SR",
+        "file": "run-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "One arm across chest the other extended walk tall, running sideways",
+          "zh-CN": "一臂横在胸前，一臂伸展，挺拔地走，横着跑"
+        }
+      },
+      {
+        "id": "idle",
+        "name": "GracefulArms_ID",
+        "file": "idle.bvh",
+        "seconds": 10.767,
+        "loop": false,
+        "words": {
+          "en": "One arm across chest the other extended walk tall, standing in place",
+          "zh-CN": "一臂横在胸前，一臂伸展，挺拔地走，原地站着"
+        }
+      },
+      {
+        "id": "changes",
+        "name": "GracefulArms_TR1",
+        "file": "changes.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "One arm across chest the other extended walk tall, changing pace and direction",
+          "zh-CN": "一臂横在胸前，一臂伸展，挺拔地走，变速、转向"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The 100STYLE Dataset - Ian Mason",
+      "url": "https://www.ianxmason.com/100style/",
+      "licence": "CC-BY-4.0"
+    }
+  ],
+  "licence": "CC-BY-4.0",
+  "publisher": "emile"
+}

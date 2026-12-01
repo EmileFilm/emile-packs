@@ -1,0 +1,130 @@
+{
+  "id": "emile/kaykit-undead",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "KayKit · undead",
+    "zh-CN": "KayKit · 亡灵"
+  },
+  "description": {
+    "en": "Stiff, jerky moves: rising from the ground, collapsing, taunting",
+    "zh-CN": "僵硬、抽动的动作：从地下起来、散架、挑衅"
+  },
+  "params": [],
+  "action": {
+    "format": "gltf",
+    "skeleton": "kaykit",
+    "file": "kaykit-undead.glb",
+    "clips": [
+      {
+        "id": "skeletons-awaken-floor",
+        "name": "Skeletons_Awaken_Floor",
+        "seconds": 2.3,
+        "loop": false,
+        "words": {
+          "en": "Wakes up from lying on the floor, stiffly",
+          "zh-CN": "从地上僵硬地醒来起身"
+        }
+      },
+      {
+        "id": "skeletons-awaken-floor-long",
+        "name": "Skeletons_Awaken_Floor_Long",
+        "seconds": 3.833,
+        "loop": false,
+        "words": {
+          "en": "Wakes up slowly from lying on the floor",
+          "zh-CN": "从地上慢慢醒来起身"
+        }
+      },
+      {
+        "id": "skeletons-awaken-standing",
+        "name": "Skeletons_Awaken_Standing",
+        "seconds": 1,
+        "loop": false,
+        "words": {
+          "en": "Jerks awake while standing",
+          "zh-CN": "站着猛地醒过来"
+        }
+      },
+      {
+        "id": "skeletons-death",
+        "name": "Skeletons_Death",
+        "seconds": 2,
+        "loop": false,
+        "words": {
+          "en": "Collapses into a heap",
+          "zh-CN": "散架一样瘫倒"
+        }
+      },
+      {
+        "id": "skeletons-death-resurrect",
+        "name": "Skeletons_Death_Resurrect",
+        "seconds": 2.7,
+        "loop": false,
+        "words": {
+          "en": "Rises again from a heap on the ground",
+          "zh-CN": "从地上的一堆里重新站起"
+        }
+      },
+      {
+        "id": "skeletons-idle",
+        "name": "Skeletons_Idle",
+        "seconds": 4.267,
+        "loop": true,
+        "words": {
+          "en": "Stands hunched and twitching, like a skeleton",
+          "zh-CN": "佝偻着抽动，像骷髅"
+        }
+      },
+      {
+        "id": "skeletons-spawn-ground",
+        "name": "Skeletons_Spawn_Ground",
+        "seconds": 3.567,
+        "loop": false,
+        "words": {
+          "en": "Claws up out of the ground",
+          "zh-CN": "从地下爬出来"
+        }
+      },
+      {
+        "id": "skeletons-taunt",
+        "name": "Skeletons_Taunt",
+        "seconds": 1.033,
+        "loop": false,
+        "words": {
+          "en": "Taunts, arms wide",
+          "zh-CN": "张开双臂挑衅"
+        }
+      },
+      {
+        "id": "skeletons-taunt-longer",
+        "name": "Skeletons_Taunt_Longer",
+        "seconds": 3,
+        "loop": false,
+        "words": {
+          "en": "Taunts for longer, arms wide",
+          "zh-CN": "张开双臂挑衅，更久"
+        }
+      },
+      {
+        "id": "skeletons-walking",
+        "name": "Skeletons_Walking",
+        "seconds": 1.6,
+        "loop": true,
+        "words": {
+          "en": "Shambles forward stiffly (in place)",
+          "zh-CN": "僵硬地拖着走（原地）"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kay Lousberg, KayKit: Character Animations 1.1",
+      "url": "https://kaylousberg.itch.io/kaykit-character-animations",
+      "licence": "CC0-1.0"
+    }
+  ],
+  "licence": "CC0-1.0",
+  "publisher": "emile"
+}

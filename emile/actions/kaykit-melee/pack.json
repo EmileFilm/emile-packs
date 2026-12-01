@@ -1,0 +1,240 @@
+{
+  "id": "emile/kaykit-melee",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "KayKit · close combat",
+    "zh-CN": "KayKit · 近战"
+  },
+  "description": {
+    "en": "Sword, axe and fist attacks, blocks and fighting stances",
+    "zh-CN": "刀剑斧与拳脚的攻击、格挡与架势"
+  },
+  "params": [],
+  "action": {
+    "format": "gltf",
+    "skeleton": "kaykit",
+    "file": "kaykit-melee.glb",
+    "clips": [
+      {
+        "id": "melee-1h-attack-chop",
+        "name": "Melee_1H_Attack_Chop",
+        "seconds": 1.067,
+        "loop": false,
+        "words": {
+          "en": "Chops down with a one-handed weapon",
+          "zh-CN": "单手武器向下劈"
+        }
+      },
+      {
+        "id": "melee-1h-attack-jump-chop",
+        "name": "Melee_1H_Attack_Jump_Chop",
+        "seconds": 1.333,
+        "loop": false,
+        "words": {
+          "en": "Jumps and chops down with a one-handed weapon",
+          "zh-CN": "跳起来单手劈下"
+        }
+      },
+      {
+        "id": "melee-1h-attack-slice-diagonal",
+        "name": "Melee_1H_Attack_Slice_Diagonal",
+        "seconds": 1,
+        "loop": false,
+        "words": {
+          "en": "Slices diagonally with a one-handed weapon",
+          "zh-CN": "单手武器斜砍"
+        }
+      },
+      {
+        "id": "melee-1h-attack-slice-horizontal",
+        "name": "Melee_1H_Attack_Slice_Horizontal",
+        "seconds": 1.367,
+        "loop": false,
+        "words": {
+          "en": "Slices sideways with a one-handed weapon",
+          "zh-CN": "单手武器横扫"
+        }
+      },
+      {
+        "id": "melee-1h-attack-stab",
+        "name": "Melee_1H_Attack_Stab",
+        "seconds": 1.6,
+        "loop": false,
+        "words": {
+          "en": "Stabs forward with a one-handed weapon",
+          "zh-CN": "单手武器向前刺"
+        }
+      },
+      {
+        "id": "melee-2h-attack-chop",
+        "name": "Melee_2H_Attack_Chop",
+        "seconds": 1.633,
+        "loop": false,
+        "words": {
+          "en": "Chops down with a two-handed weapon",
+          "zh-CN": "双手武器向下劈"
+        }
+      },
+      {
+        "id": "melee-2h-attack-slice",
+        "name": "Melee_2H_Attack_Slice",
+        "seconds": 1.1,
+        "loop": false,
+        "words": {
+          "en": "Slices with a two-handed weapon",
+          "zh-CN": "双手武器横砍"
+        }
+      },
+      {
+        "id": "melee-2h-attack-spin",
+        "name": "Melee_2H_Attack_Spin",
+        "seconds": 2.4,
+        "loop": false,
+        "words": {
+          "en": "Spins around swinging a two-handed weapon",
+          "zh-CN": "抡着双手武器转一圈"
+        }
+      },
+      {
+        "id": "melee-2h-attack-spinning",
+        "name": "Melee_2H_Attack_Spinning",
+        "seconds": 0.667,
+        "loop": true,
+        "words": {
+          "en": "Keeps spinning with a two-handed weapon",
+          "zh-CN": "抡着双手武器一直转"
+        }
+      },
+      {
+        "id": "melee-2h-attack-stab",
+        "name": "Melee_2H_Attack_Stab",
+        "seconds": 1.6,
+        "loop": false,
+        "words": {
+          "en": "Stabs forward with a two-handed weapon",
+          "zh-CN": "双手武器向前刺"
+        }
+      },
+      {
+        "id": "melee-2h-idle",
+        "name": "Melee_2H_Idle",
+        "seconds": 1.067,
+        "loop": true,
+        "words": {
+          "en": "Stands holding a two-handed weapon ready",
+          "zh-CN": "双手持武器站着待命"
+        }
+      },
+      {
+        "id": "melee-block",
+        "name": "Melee_Block",
+        "seconds": 1.067,
+        "loop": false,
+        "words": {
+          "en": "Raises a guard to block",
+          "zh-CN": "举起格挡"
+        }
+      },
+      {
+        "id": "melee-block-attack",
+        "name": "Melee_Block_Attack",
+        "seconds": 1.067,
+        "loop": false,
+        "words": {
+          "en": "Blocks, then strikes back",
+          "zh-CN": "先格挡再反击"
+        }
+      },
+      {
+        "id": "melee-block-hit",
+        "name": "Melee_Block_Hit",
+        "seconds": 1.067,
+        "loop": false,
+        "words": {
+          "en": "Blocks a blow and is pushed back",
+          "zh-CN": "挡住一击，被推后"
+        }
+      },
+      {
+        "id": "melee-blocking",
+        "name": "Melee_Blocking",
+        "seconds": 1.067,
+        "loop": true,
+        "words": {
+          "en": "Holds a block, guard up",
+          "zh-CN": "一直举着格挡"
+        }
+      },
+      {
+        "id": "melee-dualwield-attack-chop",
+        "name": "Melee_Dualwield_Attack_Chop",
+        "seconds": 1.267,
+        "loop": false,
+        "words": {
+          "en": "Chops down with a weapon in each hand",
+          "zh-CN": "双手各持武器向下劈"
+        }
+      },
+      {
+        "id": "melee-dualwield-attack-slice",
+        "name": "Melee_Dualwield_Attack_Slice",
+        "seconds": 1.167,
+        "loop": false,
+        "words": {
+          "en": "Slices with a weapon in each hand",
+          "zh-CN": "双手各持武器横砍"
+        }
+      },
+      {
+        "id": "melee-dualwield-attack-stab",
+        "name": "Melee_Dualwield_Attack_Stab",
+        "seconds": 1.6,
+        "loop": false,
+        "words": {
+          "en": "Stabs with a weapon in each hand",
+          "zh-CN": "双手各持武器刺"
+        }
+      },
+      {
+        "id": "melee-unarmed-attack-kick",
+        "name": "Melee_Unarmed_Attack_Kick",
+        "seconds": 0.933,
+        "loop": false,
+        "words": {
+          "en": "Kicks forward",
+          "zh-CN": "向前踢一脚"
+        }
+      },
+      {
+        "id": "melee-unarmed-attack-punch-a",
+        "name": "Melee_Unarmed_Attack_Punch_A",
+        "seconds": 1.167,
+        "loop": false,
+        "words": {
+          "en": "Throws a punch",
+          "zh-CN": "打出一拳"
+        }
+      },
+      {
+        "id": "melee-unarmed-idle",
+        "name": "Melee_Unarmed_Idle",
+        "seconds": 1.067,
+        "loop": true,
+        "words": {
+          "en": "Stands in a fighting stance, fists up",
+          "zh-CN": "摆出格斗架势，举着拳"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kay Lousberg, KayKit: Character Animations 1.1",
+      "url": "https://kaylousberg.itch.io/kaykit-character-animations",
+      "licence": "CC0-1.0"
+    }
+  ],
+  "licence": "CC0-1.0",
+  "publisher": "emile"
+}

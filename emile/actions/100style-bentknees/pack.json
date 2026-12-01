@@ -1,0 +1,117 @@
+{
+  "id": "emile/100style-bentknees",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "100STYLE · Bent Knees",
+    "zh-CN": "100STYLE · 膝盖尽量弯"
+  },
+  "description": {
+    "en": "One way of moving, walked, run and stood in: Bend knees as much as possible",
+    "zh-CN": "一种走法，走、跑与站着的样子：膝盖尽量弯"
+  },
+  "params": [],
+  "action": {
+    "format": "bvh",
+    "skeleton": "100style",
+    "clips": [
+      {
+        "id": "walk-forward",
+        "name": "BentKnees_FW",
+        "file": "walk-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Bend knees as much as possible, walking forward",
+          "zh-CN": "膝盖尽量弯，向前走"
+        }
+      },
+      {
+        "id": "walk-backward",
+        "name": "BentKnees_BW",
+        "file": "walk-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Bend knees as much as possible, walking backward",
+          "zh-CN": "膝盖尽量弯，倒着走"
+        }
+      },
+      {
+        "id": "walk-sideways",
+        "name": "BentKnees_SW",
+        "file": "walk-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Bend knees as much as possible, walking sideways",
+          "zh-CN": "膝盖尽量弯，横着走"
+        }
+      },
+      {
+        "id": "run-forward",
+        "name": "BentKnees_FR",
+        "file": "run-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Bend knees as much as possible, running forward",
+          "zh-CN": "膝盖尽量弯，向前跑"
+        }
+      },
+      {
+        "id": "run-backward",
+        "name": "BentKnees_BR",
+        "file": "run-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Bend knees as much as possible, running backward",
+          "zh-CN": "膝盖尽量弯，倒着跑"
+        }
+      },
+      {
+        "id": "run-sideways",
+        "name": "BentKnees_SR",
+        "file": "run-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Bend knees as much as possible, running sideways",
+          "zh-CN": "膝盖尽量弯，横着跑"
+        }
+      },
+      {
+        "id": "idle",
+        "name": "BentKnees_ID",
+        "file": "idle.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Bend knees as much as possible, standing in place",
+          "zh-CN": "膝盖尽量弯，原地站着"
+        }
+      },
+      {
+        "id": "changes",
+        "name": "BentKnees_TR1",
+        "file": "changes.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Bend knees as much as possible, changing pace and direction",
+          "zh-CN": "膝盖尽量弯，变速、转向"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The 100STYLE Dataset - Ian Mason",
+      "url": "https://www.ianxmason.com/100style/",
+      "licence": "CC-BY-4.0"
+    }
+  ],
+  "licence": "CC-BY-4.0",
+  "publisher": "emile"
+}

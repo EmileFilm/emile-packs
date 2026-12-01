@@ -1,0 +1,130 @@
+{
+  "id": "emile/kaykit-movement",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "KayKit · walk, run, jump",
+    "zh-CN": "KayKit · 走、跑、跳"
+  },
+  "description": {
+    "en": "Walks, runs and jumps, in place: the figure stays where it is put",
+    "zh-CN": "走、跑、跳，原地：人物不离开放的位置"
+  },
+  "params": [],
+  "action": {
+    "format": "gltf",
+    "skeleton": "kaykit",
+    "file": "kaykit-movement.glb",
+    "clips": [
+      {
+        "id": "jump-full-long",
+        "name": "Jump_Full_Long",
+        "seconds": 2.333,
+        "loop": false,
+        "words": {
+          "en": "A whole long jump: take-off, flight, landing",
+          "zh-CN": "一个完整的远跳：起跳、腾空、落地"
+        }
+      },
+      {
+        "id": "jump-full-short",
+        "name": "Jump_Full_Short",
+        "seconds": 1.167,
+        "loop": false,
+        "words": {
+          "en": "A whole short jump",
+          "zh-CN": "一个完整的小跳"
+        }
+      },
+      {
+        "id": "jump-idle",
+        "name": "Jump_Idle",
+        "seconds": 1.067,
+        "loop": true,
+        "words": {
+          "en": "In the air mid-jump",
+          "zh-CN": "跳在半空"
+        }
+      },
+      {
+        "id": "jump-land",
+        "name": "Jump_Land",
+        "seconds": 0.667,
+        "loop": false,
+        "words": {
+          "en": "Lands from a jump, knees bending to take it",
+          "zh-CN": "跳下落地，屈膝缓冲"
+        }
+      },
+      {
+        "id": "jump-start",
+        "name": "Jump_Start",
+        "seconds": 0.6,
+        "loop": false,
+        "words": {
+          "en": "Crouches and springs up into a jump",
+          "zh-CN": "下蹲起跳"
+        }
+      },
+      {
+        "id": "running-a",
+        "name": "Running_A",
+        "seconds": 0.8,
+        "loop": true,
+        "words": {
+          "en": "Runs (in place)",
+          "zh-CN": "跑（原地）"
+        }
+      },
+      {
+        "id": "running-b",
+        "name": "Running_B",
+        "seconds": 0.8,
+        "loop": true,
+        "words": {
+          "en": "Runs, a second style (in place)",
+          "zh-CN": "跑，另一种跑法（原地）"
+        }
+      },
+      {
+        "id": "walking-a",
+        "name": "Walking_A",
+        "seconds": 1.067,
+        "loop": true,
+        "words": {
+          "en": "Walks (in place)",
+          "zh-CN": "走（原地）"
+        }
+      },
+      {
+        "id": "walking-b",
+        "name": "Walking_B",
+        "seconds": 1.067,
+        "loop": true,
+        "words": {
+          "en": "Walks, a second style (in place)",
+          "zh-CN": "走，另一种走法（原地）"
+        }
+      },
+      {
+        "id": "walking-c",
+        "name": "Walking_C",
+        "seconds": 1.6,
+        "loop": true,
+        "words": {
+          "en": "Walks slowly, a third style (in place)",
+          "zh-CN": "慢慢走，第三种走法（原地）"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kay Lousberg, KayKit: Character Animations 1.1",
+      "url": "https://kaylousberg.itch.io/kaykit-character-animations",
+      "licence": "CC0-1.0"
+    }
+  ],
+  "licence": "CC0-1.0",
+  "publisher": "emile"
+}

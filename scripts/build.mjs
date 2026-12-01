@@ -74,7 +74,7 @@ if (values['public-key']) {
 
 // Every pack folder: <publisher>/<kind's folder>/<name>/pack.json (scripts/skills.mjs)
 const packDirs = packFolders(ROOT)
-if (!packDirs.length) fail('no packs (<publisher>/<filters|transitions|sounds|instruments>/<name>/pack.json)')
+if (!packDirs.length) fail('no packs (<publisher>/<filters|transitions|looks|sounds|instruments|actions>/<name>/pack.json)')
 // The packs with a shader (filters and transitions): what is compiled, what
 // the Skill's runner wraps and what skills/emile-shaders carries
 const kindOf = dir => JSON.parse(fs.readFileSync(path.join(dir, 'pack.json'), 'utf8')).kind
@@ -164,17 +164,17 @@ const previewOf = dir => {
 // A pack's recording as its asset (Émile's pack-index.mjs packSource), never
 // in the repository (jsDelivr serves a version only under 50 MB): an
 // instrument's samples as assets/<publisher>-<name>-<version>-samples.zip,
-// a sound's WAV as …-sound.zip; made once and kept, so a published
+// a sound's WAV as …-sound.zip, an action set's motion/ as …-motion.zip; made once and kept, so a published
 // version's asset never changes; uploaded to the release `assets`
 // (scripts/assets.mjs)
 const assetsDir = path.join(ROOT, 'assets')
 function assetOf(dir, pack) {
-  const what = pack.kind === 'instrument' ? 'samples' : 'sound'
+  const what = { instrument: 'samples', sound: 'sound', action: 'motion' }[pack.kind]
   const name = `${pack.id.replace('/', '-')}-${pack.version}-${what}.zip`
   const file = path.join(assetsDir, name)
   if (!fs.existsSync(file)) {
     fs.mkdirSync(assetsDir, { recursive: true })
-    const args = pack.kind === 'instrument' ? ['-c', '-k', '--keepParent', path.join(dir, 'samples'), file] : ['-c', '-k', path.join(dir, pack.sound.file), file]
+    const args = pack.kind === 'sound' ? ['-c', '-k', path.join(dir, pack.sound.file), file] : ['-c', '-k', '--keepParent', path.join(dir, what), file]
     execFileSync('ditto', args)
   }
   return { asset: name, bytes: fs.statSync(file).size, sha256: sha256(file) }
@@ -184,11 +184,11 @@ const packs = packDirs.map(dir => {
   const folder = path.relative(ROOT, dir).split(path.sep).join('/')
   if (folder !== `${pack.id.split('/')[0]}/${KIND_FOLDER[pack.kind]}/${pack.id.split('/')[1]}`) fail(`${folder}: a ${pack.kind} called ${pack.id} belongs in ${pack.id.split('/')[0]}/${KIND_FOLDER[pack.kind]}/${pack.id.split('/')[1]}/`)
   const files = packFiles(dir).map(f => fileEntry(dir, f))
-  if (pack.kind === 'instrument' || pack.kind === 'sound') files.push(assetOf(dir, pack))
+  if (['instrument', 'sound', 'action'].includes(pack.kind)) files.push(assetOf(dir, pack))
   return {
     id: pack.id, folder: `${folder}/`, version: pack.version, kind: pack.kind, category: pack.category ?? null,
     title: pack.title, description: pack.description, params: pack.params, preview: previewOf(dir),
-    ...(pack.instrument ? { instrument: pack.instrument } : {}), ...(pack.sound ? { sound: pack.sound } : {}), ...(pack.sources ? { sources: pack.sources } : {}),
+    ...(pack.instrument ? { instrument: pack.instrument } : {}), ...(pack.sound ? { sound: pack.sound } : {}), ...(pack.action ? { action: pack.action } : {}), ...(pack.sources ? { sources: pack.sources } : {}),
     licence: pack.licence, files
   }
 }).sort((a, b) => a.id.localeCompare(b.id))

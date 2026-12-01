@@ -1,0 +1,117 @@
+{
+  "id": "emile/100style-walkingstickright",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "100STYLE · Walking Stick Right",
+    "zh-CN": "100STYLE · 拄着拐杖走（另一只手）"
+  },
+  "description": {
+    "en": "One way of moving, walked, run and stood in: Walk with a stick – used broom handle",
+    "zh-CN": "一种走法，走、跑与站着的样子：拄着拐杖走（另一只手）"
+  },
+  "params": [],
+  "action": {
+    "format": "bvh",
+    "skeleton": "100style",
+    "clips": [
+      {
+        "id": "walk-forward",
+        "name": "WalkingStickRight_FW",
+        "file": "walk-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Walk with a stick – used broom handle, walking forward",
+          "zh-CN": "拄着拐杖走（另一只手），向前走"
+        }
+      },
+      {
+        "id": "walk-backward",
+        "name": "WalkingStickRight_BW",
+        "file": "walk-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Walk with a stick – used broom handle, walking backward",
+          "zh-CN": "拄着拐杖走（另一只手），倒着走"
+        }
+      },
+      {
+        "id": "walk-sideways",
+        "name": "WalkingStickRight_SW",
+        "file": "walk-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Walk with a stick – used broom handle, walking sideways",
+          "zh-CN": "拄着拐杖走（另一只手），横着走"
+        }
+      },
+      {
+        "id": "run-forward",
+        "name": "WalkingStickRight_FR",
+        "file": "run-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Walk with a stick – used broom handle, running forward",
+          "zh-CN": "拄着拐杖走（另一只手），向前跑"
+        }
+      },
+      {
+        "id": "run-backward",
+        "name": "WalkingStickRight_BR",
+        "file": "run-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Walk with a stick – used broom handle, running backward",
+          "zh-CN": "拄着拐杖走（另一只手），倒着跑"
+        }
+      },
+      {
+        "id": "run-sideways",
+        "name": "WalkingStickRight_SR",
+        "file": "run-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Walk with a stick – used broom handle, running sideways",
+          "zh-CN": "拄着拐杖走（另一只手），横着跑"
+        }
+      },
+      {
+        "id": "idle",
+        "name": "WalkingStickRight_ID",
+        "file": "idle.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Walk with a stick – used broom handle, standing in place",
+          "zh-CN": "拄着拐杖走（另一只手），原地站着"
+        }
+      },
+      {
+        "id": "changes",
+        "name": "WalkingStickRight_TR1",
+        "file": "changes.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Walk with a stick – used broom handle, changing pace and direction",
+          "zh-CN": "拄着拐杖走（另一只手），变速、转向"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The 100STYLE Dataset - Ian Mason",
+      "url": "https://www.ianxmason.com/100style/",
+      "licence": "CC-BY-4.0"
+    }
+  ],
+  "licence": "CC-BY-4.0",
+  "publisher": "emile"
+}

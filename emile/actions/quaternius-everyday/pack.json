@@ -1,0 +1,450 @@
+{
+  "id": "emile/quaternius-everyday",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "Quaternius · everyday and action",
+    "zh-CN": "Quaternius · 日常与动作"
+  },
+  "description": {
+    "en": "Walking, jogging, sprinting, sitting, talking, driving, swimming, jumping, fighting: moves that travel as they were made",
+    "zh-CN": "走、慢跑、冲刺、坐、说话、开车、游泳、跳、打斗：会照原样移动位置"
+  },
+  "params": [],
+  "action": {
+    "format": "gltf",
+    "skeleton": "quaternius",
+    "file": "quaternius-everyday.glb",
+    "clips": [
+      {
+        "id": "crouch-fwd-loop",
+        "name": "Crouch_Fwd_Loop",
+        "seconds": 2,
+        "loop": true,
+        "words": {
+          "en": "Walks forward crouched low, sneaking",
+          "zh-CN": "蹲低身子向前走，像在潜行"
+        }
+      },
+      {
+        "id": "crouch-idle-loop",
+        "name": "Crouch_Idle_Loop",
+        "seconds": 2.933,
+        "loop": true,
+        "words": {
+          "en": "Crouches low and waits, looking around",
+          "zh-CN": "蹲着等，左右看"
+        }
+      },
+      {
+        "id": "dance-loop",
+        "name": "Dance_Loop",
+        "seconds": 1,
+        "loop": true,
+        "words": {
+          "en": "Dances on the spot, a short bouncy loop",
+          "zh-CN": "原地跳舞，轻快的一小段循环"
+        }
+      },
+      {
+        "id": "death01",
+        "name": "Death01",
+        "seconds": 2.4,
+        "loop": false,
+        "words": {
+          "en": "Is hit and falls to the ground, dead",
+          "zh-CN": "中招倒地，死去"
+        }
+      },
+      {
+        "id": "driving-loop",
+        "name": "Driving_Loop",
+        "seconds": 1.667,
+        "loop": true,
+        "words": {
+          "en": "Sits and steers a wheel, driving",
+          "zh-CN": "坐着转方向盘，在开车"
+        }
+      },
+      {
+        "id": "fixing-kneeling",
+        "name": "Fixing_Kneeling",
+        "seconds": 5.2,
+        "loop": false,
+        "words": {
+          "en": "Kneels and works on something low with both hands",
+          "zh-CN": "跪下，双手修理低处的东西"
+        }
+      },
+      {
+        "id": "hit-chest",
+        "name": "Hit_Chest",
+        "seconds": 0.333,
+        "loop": false,
+        "words": {
+          "en": "Takes a blow to the chest and staggers back a little",
+          "zh-CN": "胸口挨了一下，往后晃一步"
+        }
+      },
+      {
+        "id": "hit-head",
+        "name": "Hit_Head",
+        "seconds": 0.433,
+        "loop": false,
+        "words": {
+          "en": "Takes a blow to the head, the head snaps back",
+          "zh-CN": "头上挨了一下，头往后一甩"
+        }
+      },
+      {
+        "id": "idle-loop",
+        "name": "Idle_Loop",
+        "seconds": 2.5,
+        "loop": true,
+        "words": {
+          "en": "Stands relaxed, breathing, weight shifting",
+          "zh-CN": "放松地站着，呼吸，重心轻轻换"
+        }
+      },
+      {
+        "id": "idle-talking-loop",
+        "name": "Idle_Talking_Loop",
+        "seconds": 2.933,
+        "loop": true,
+        "words": {
+          "en": "Stands and talks, hands moving as it speaks",
+          "zh-CN": "站着说话，手跟着比划"
+        }
+      },
+      {
+        "id": "idle-torch-loop",
+        "name": "Idle_Torch_Loop",
+        "seconds": 1.267,
+        "loop": true,
+        "words": {
+          "en": "Stands holding a torch up in one hand",
+          "zh-CN": "站着，一只手举着火把"
+        }
+      },
+      {
+        "id": "interact",
+        "name": "Interact",
+        "seconds": 2,
+        "loop": false,
+        "words": {
+          "en": "Reaches forward and presses or takes something at chest height",
+          "zh-CN": "向前伸手，按或拿胸口高度的东西"
+        }
+      },
+      {
+        "id": "jog-fwd-loop",
+        "name": "Jog_Fwd_Loop",
+        "seconds": 0.933,
+        "loop": true,
+        "words": {
+          "en": "Jogs forward at an easy pace",
+          "zh-CN": "轻松地向前慢跑"
+        }
+      },
+      {
+        "id": "jump-land",
+        "name": "Jump_Land",
+        "seconds": 1.267,
+        "loop": false,
+        "words": {
+          "en": "Lands from a jump, knees bending to take it",
+          "zh-CN": "跳下落地，屈膝缓冲"
+        }
+      },
+      {
+        "id": "jump-loop",
+        "name": "Jump_Loop",
+        "seconds": 2.5,
+        "loop": true,
+        "words": {
+          "en": "In the air mid-jump, legs tucked",
+          "zh-CN": "跳在半空，收腿"
+        }
+      },
+      {
+        "id": "jump-start",
+        "name": "Jump_Start",
+        "seconds": 1.333,
+        "loop": false,
+        "words": {
+          "en": "Crouches and springs up into a jump",
+          "zh-CN": "下蹲起跳"
+        }
+      },
+      {
+        "id": "pickup-table",
+        "name": "PickUp_Table",
+        "seconds": 0.833,
+        "loop": false,
+        "words": {
+          "en": "Picks something up from a table in front of it",
+          "zh-CN": "从面前的桌上拿起东西"
+        }
+      },
+      {
+        "id": "pistol-aim-down",
+        "name": "Pistol_Aim_Down",
+        "seconds": 0.167,
+        "loop": false,
+        "words": {
+          "en": "Holds a pistol aimed downward (a pose)",
+          "zh-CN": "握手枪向下瞄准（一个姿势）"
+        }
+      },
+      {
+        "id": "pistol-aim-neutral",
+        "name": "Pistol_Aim_Neutral",
+        "seconds": 0.167,
+        "loop": false,
+        "words": {
+          "en": "Holds a pistol aimed straight ahead (a pose)",
+          "zh-CN": "握手枪平端向前瞄准（一个姿势）"
+        }
+      },
+      {
+        "id": "pistol-aim-up",
+        "name": "Pistol_Aim_Up",
+        "seconds": 0.167,
+        "loop": false,
+        "words": {
+          "en": "Holds a pistol aimed upward (a pose)",
+          "zh-CN": "握手枪向上瞄准（一个姿势）"
+        }
+      },
+      {
+        "id": "pistol-idle-loop",
+        "name": "Pistol_Idle_Loop",
+        "seconds": 1.667,
+        "loop": true,
+        "words": {
+          "en": "Stands with a pistol held low and ready",
+          "zh-CN": "站着，手枪低端待命"
+        }
+      },
+      {
+        "id": "pistol-reload",
+        "name": "Pistol_Reload",
+        "seconds": 1.667,
+        "loop": false,
+        "words": {
+          "en": "Reloads a pistol",
+          "zh-CN": "给手枪换弹"
+        }
+      },
+      {
+        "id": "pistol-shoot",
+        "name": "Pistol_Shoot",
+        "seconds": 0.633,
+        "loop": false,
+        "words": {
+          "en": "Fires a pistol once, the arm kicking back",
+          "zh-CN": "开一枪，手臂后坐"
+        }
+      },
+      {
+        "id": "punch-cross",
+        "name": "Punch_Cross",
+        "seconds": 1,
+        "loop": false,
+        "words": {
+          "en": "Throws a strong cross punch with the rear hand",
+          "zh-CN": "后手打出一记有力的直拳"
+        }
+      },
+      {
+        "id": "punch-jab",
+        "name": "Punch_Jab",
+        "seconds": 0.867,
+        "loop": false,
+        "words": {
+          "en": "Throws a quick jab with the lead hand",
+          "zh-CN": "前手快速刺拳"
+        }
+      },
+      {
+        "id": "push-loop",
+        "name": "Push_Loop",
+        "seconds": 2.667,
+        "loop": true,
+        "words": {
+          "en": "Leans in and pushes something heavy forward",
+          "zh-CN": "身体前倾，推一个重物向前"
+        }
+      },
+      {
+        "id": "roll",
+        "name": "Roll",
+        "seconds": 1.467,
+        "loop": false,
+        "words": {
+          "en": "Dives into a forward roll and comes up",
+          "zh-CN": "向前翻滚再起身"
+        }
+      },
+      {
+        "id": "sitting-enter",
+        "name": "Sitting_Enter",
+        "seconds": 1.3,
+        "loop": false,
+        "words": {
+          "en": "Sits down onto a seat behind it",
+          "zh-CN": "坐到身后的椅子上"
+        }
+      },
+      {
+        "id": "sitting-exit",
+        "name": "Sitting_Exit",
+        "seconds": 1.033,
+        "loop": false,
+        "words": {
+          "en": "Stands up from a seat",
+          "zh-CN": "从椅子上站起来"
+        }
+      },
+      {
+        "id": "sitting-idle-loop",
+        "name": "Sitting_Idle_Loop",
+        "seconds": 1.667,
+        "loop": true,
+        "words": {
+          "en": "Sits relaxed on a seat",
+          "zh-CN": "放松地坐着"
+        }
+      },
+      {
+        "id": "sitting-talking-loop",
+        "name": "Sitting_Talking_Loop",
+        "seconds": 2.933,
+        "loop": true,
+        "words": {
+          "en": "Sits and talks, hands moving",
+          "zh-CN": "坐着说话，手跟着比划"
+        }
+      },
+      {
+        "id": "spell-simple-enter",
+        "name": "Spell_Simple_Enter",
+        "seconds": 0.533,
+        "loop": false,
+        "words": {
+          "en": "Raises a hand to begin casting a spell",
+          "zh-CN": "抬手开始施法"
+        }
+      },
+      {
+        "id": "spell-simple-exit",
+        "name": "Spell_Simple_Exit",
+        "seconds": 0.433,
+        "loop": false,
+        "words": {
+          "en": "Lowers the casting hand",
+          "zh-CN": "放下施法的手"
+        }
+      },
+      {
+        "id": "spell-simple-idle-loop",
+        "name": "Spell_Simple_Idle_Loop",
+        "seconds": 2.1,
+        "loop": true,
+        "words": {
+          "en": "Holds a hand up, gathering a spell",
+          "zh-CN": "举着手，蓄着法术"
+        }
+      },
+      {
+        "id": "spell-simple-shoot",
+        "name": "Spell_Simple_Shoot",
+        "seconds": 0.5,
+        "loop": false,
+        "words": {
+          "en": "Thrusts a hand forward, releasing a spell",
+          "zh-CN": "手向前一推，放出法术"
+        }
+      },
+      {
+        "id": "sprint-loop",
+        "name": "Sprint_Loop",
+        "seconds": 0.667,
+        "loop": true,
+        "words": {
+          "en": "Sprints forward at full speed",
+          "zh-CN": "全速向前冲刺"
+        }
+      },
+      {
+        "id": "swim-fwd-loop",
+        "name": "Swim_Fwd_Loop",
+        "seconds": 1.333,
+        "loop": true,
+        "words": {
+          "en": "Swims forward, arms stroking",
+          "zh-CN": "向前游，手臂划水"
+        }
+      },
+      {
+        "id": "swim-idle-loop",
+        "name": "Swim_Idle_Loop",
+        "seconds": 3.333,
+        "loop": true,
+        "words": {
+          "en": "Treads water in place",
+          "zh-CN": "原地踩水"
+        }
+      },
+      {
+        "id": "sword-attack",
+        "name": "Sword_Attack",
+        "seconds": 1.533,
+        "loop": false,
+        "words": {
+          "en": "Swings a sword in one strong attack",
+          "zh-CN": "挥剑猛砍一下"
+        }
+      },
+      {
+        "id": "sword-idle",
+        "name": "Sword_Idle",
+        "seconds": 1.667,
+        "loop": true,
+        "words": {
+          "en": "Stands with a sword held ready",
+          "zh-CN": "持剑站着待命"
+        }
+      },
+      {
+        "id": "walk-formal-loop",
+        "name": "Walk_Formal_Loop",
+        "seconds": 1.333,
+        "loop": true,
+        "words": {
+          "en": "Walks forward upright and composed, a formal gait",
+          "zh-CN": "挺直、端正地向前走，正式的步态"
+        }
+      },
+      {
+        "id": "walk-loop",
+        "name": "Walk_Loop",
+        "seconds": 1.333,
+        "loop": true,
+        "words": {
+          "en": "Walks forward at an ordinary pace",
+          "zh-CN": "以普通的速度向前走"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Quaternius, Universal Animation Library (Standard)",
+      "url": "https://quaternius.itch.io/universal-animation-library",
+      "licence": "CC0-1.0"
+    }
+  ],
+  "licence": "CC0-1.0",
+  "publisher": "emile"
+}

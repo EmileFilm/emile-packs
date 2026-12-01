@@ -1,0 +1,128 @@
+{
+  "id": "emile/100style-righthop",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "100STYLE · Right Hop",
+    "zh-CN": "100STYLE · 右脚单脚跳"
+  },
+  "description": {
+    "en": "One way of moving, walked, run and stood in: Hop on right foot",
+    "zh-CN": "一种走法，走、跑与站着的样子：右脚单脚跳"
+  },
+  "params": [],
+  "action": {
+    "format": "bvh",
+    "skeleton": "100style",
+    "clips": [
+      {
+        "id": "walk-forward",
+        "name": "RightHop_FW",
+        "file": "walk-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Hop on right foot, walking forward",
+          "zh-CN": "右脚单脚跳，向前走"
+        }
+      },
+      {
+        "id": "walk-backward",
+        "name": "RightHop_BW",
+        "file": "walk-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Hop on right foot, walking backward",
+          "zh-CN": "右脚单脚跳，倒着走"
+        }
+      },
+      {
+        "id": "walk-sideways",
+        "name": "RightHop_SW",
+        "file": "walk-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Hop on right foot, walking sideways",
+          "zh-CN": "右脚单脚跳，横着走"
+        }
+      },
+      {
+        "id": "run-forward",
+        "name": "RightHop_FR",
+        "file": "run-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Hop on right foot, running forward",
+          "zh-CN": "右脚单脚跳，向前跑"
+        }
+      },
+      {
+        "id": "run-backward",
+        "name": "RightHop_BR",
+        "file": "run-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Hop on right foot, running backward",
+          "zh-CN": "右脚单脚跳，倒着跑"
+        }
+      },
+      {
+        "id": "run-sideways",
+        "name": "RightHop_SR",
+        "file": "run-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Hop on right foot, running sideways",
+          "zh-CN": "右脚单脚跳，横着跑"
+        }
+      },
+      {
+        "id": "idle",
+        "name": "RightHop_ID",
+        "file": "idle.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Hop on right foot, standing in place",
+          "zh-CN": "右脚单脚跳，原地站着"
+        }
+      },
+      {
+        "id": "changes",
+        "name": "RightHop_TR1",
+        "file": "changes.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Hop on right foot, changing pace and direction",
+          "zh-CN": "右脚单脚跳，变速、转向"
+        }
+      },
+      {
+        "id": "changes-2",
+        "name": "RightHop_TR2",
+        "file": "changes-2.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Hop on right foot, changing pace and direction, again",
+          "zh-CN": "右脚单脚跳，再一次变速、转向"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The 100STYLE Dataset - Ian Mason",
+      "url": "https://www.ianxmason.com/100style/",
+      "licence": "CC-BY-4.0"
+    }
+  ],
+  "licence": "CC-BY-4.0",
+  "publisher": "emile"
+}

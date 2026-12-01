@@ -1,0 +1,310 @@
+{
+  "id": "emile/kaykit-tools",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "KayKit · working with tools",
+    "zh-CN": "KayKit · 干活"
+  },
+  "description": {
+    "en": "Chopping, digging, hammering, sawing, fishing, picking a lock",
+    "zh-CN": "劈柴、挖地、敲锤、锯、钓鱼、撬锁"
+  },
+  "params": [],
+  "action": {
+    "format": "gltf",
+    "skeleton": "kaykit",
+    "file": "kaykit-tools.glb",
+    "clips": [
+      {
+        "id": "chop",
+        "name": "Chop",
+        "seconds": 4.333,
+        "loop": false,
+        "words": {
+          "en": "Chops wood with an axe, a few strokes",
+          "zh-CN": "用斧头劈几下柴"
+        }
+      },
+      {
+        "id": "chopping",
+        "name": "Chopping",
+        "seconds": 1.333,
+        "loop": true,
+        "words": {
+          "en": "Keeps chopping with an axe",
+          "zh-CN": "一直用斧头劈"
+        }
+      },
+      {
+        "id": "dig",
+        "name": "Dig",
+        "seconds": 4.667,
+        "loop": false,
+        "words": {
+          "en": "Digs with a shovel, a few strokes",
+          "zh-CN": "用铲子挖几下"
+        }
+      },
+      {
+        "id": "digging",
+        "name": "Digging",
+        "seconds": 1.4,
+        "loop": true,
+        "words": {
+          "en": "Keeps digging with a shovel",
+          "zh-CN": "一直用铲子挖"
+        }
+      },
+      {
+        "id": "fishing-bite",
+        "name": "Fishing_Bite",
+        "seconds": 2.233,
+        "loop": false,
+        "words": {
+          "en": "Feels a fish bite on the rod",
+          "zh-CN": "鱼咬钩了，竿一沉"
+        }
+      },
+      {
+        "id": "fishing-cast",
+        "name": "Fishing_Cast",
+        "seconds": 1.933,
+        "loop": false,
+        "words": {
+          "en": "Casts a fishing line",
+          "zh-CN": "甩竿"
+        }
+      },
+      {
+        "id": "fishing-catch",
+        "name": "Fishing_Catch",
+        "seconds": 3.233,
+        "loop": false,
+        "words": {
+          "en": "Pulls in a catch",
+          "zh-CN": "把鱼拉上来"
+        }
+      },
+      {
+        "id": "fishing-idle",
+        "name": "Fishing_Idle",
+        "seconds": 2.333,
+        "loop": true,
+        "words": {
+          "en": "Holds a fishing rod, waiting",
+          "zh-CN": "握着鱼竿等"
+        }
+      },
+      {
+        "id": "fishing-reeling",
+        "name": "Fishing_Reeling",
+        "seconds": 1.6,
+        "loop": true,
+        "words": {
+          "en": "Reels in a line",
+          "zh-CN": "收线"
+        }
+      },
+      {
+        "id": "fishing-struggling",
+        "name": "Fishing_Struggling",
+        "seconds": 3.433,
+        "loop": false,
+        "words": {
+          "en": "Struggles with a fish on the line",
+          "zh-CN": "和咬钩的鱼较劲"
+        }
+      },
+      {
+        "id": "fishing-tug",
+        "name": "Fishing_Tug",
+        "seconds": 1.9,
+        "loop": false,
+        "words": {
+          "en": "Tugs the rod once",
+          "zh-CN": "拽一下竿"
+        }
+      },
+      {
+        "id": "hammer",
+        "name": "Hammer",
+        "seconds": 4.333,
+        "loop": false,
+        "words": {
+          "en": "Hammers a few strokes",
+          "zh-CN": "用锤子敲几下"
+        }
+      },
+      {
+        "id": "hammering",
+        "name": "Hammering",
+        "seconds": 2.667,
+        "loop": true,
+        "words": {
+          "en": "Keeps hammering",
+          "zh-CN": "一直敲锤子"
+        }
+      },
+      {
+        "id": "holding-a",
+        "name": "Holding_A",
+        "seconds": 1,
+        "loop": true,
+        "words": {
+          "en": "Stands holding something in front",
+          "zh-CN": "站着，手里在面前拿着东西"
+        }
+      },
+      {
+        "id": "holding-b",
+        "name": "Holding_B",
+        "seconds": 1,
+        "loop": true,
+        "words": {
+          "en": "Stands holding something, a second way",
+          "zh-CN": "站着拿着东西，另一种拿法"
+        }
+      },
+      {
+        "id": "holding-c",
+        "name": "Holding_C",
+        "seconds": 1,
+        "loop": true,
+        "words": {
+          "en": "Stands holding something, a third way",
+          "zh-CN": "站着拿着东西，第三种拿法"
+        }
+      },
+      {
+        "id": "lockpick",
+        "name": "Lockpick",
+        "seconds": 3,
+        "loop": false,
+        "words": {
+          "en": "Picks a lock, crouched at it",
+          "zh-CN": "蹲在锁前撬锁"
+        }
+      },
+      {
+        "id": "lockpicking",
+        "name": "Lockpicking",
+        "seconds": 2.333,
+        "loop": true,
+        "words": {
+          "en": "Keeps picking a lock",
+          "zh-CN": "一直在撬锁"
+        }
+      },
+      {
+        "id": "pickaxe",
+        "name": "Pickaxe",
+        "seconds": 6.033,
+        "loop": false,
+        "words": {
+          "en": "Swings a pickaxe a few times",
+          "zh-CN": "挥几下镐"
+        }
+      },
+      {
+        "id": "pickaxing",
+        "name": "Pickaxing",
+        "seconds": 3.733,
+        "loop": true,
+        "words": {
+          "en": "Keeps swinging a pickaxe",
+          "zh-CN": "一直挥镐"
+        }
+      },
+      {
+        "id": "saw",
+        "name": "Saw",
+        "seconds": 2.4,
+        "loop": false,
+        "words": {
+          "en": "Saws a few strokes",
+          "zh-CN": "锯几下"
+        }
+      },
+      {
+        "id": "sawing",
+        "name": "Sawing",
+        "seconds": 0.667,
+        "loop": true,
+        "words": {
+          "en": "Keeps sawing",
+          "zh-CN": "一直在锯"
+        }
+      },
+      {
+        "id": "work-a",
+        "name": "Work_A",
+        "seconds": 2.533,
+        "loop": false,
+        "words": {
+          "en": "Works at something at waist height",
+          "zh-CN": "在腰的高度干活"
+        }
+      },
+      {
+        "id": "work-b",
+        "name": "Work_B",
+        "seconds": 3.1,
+        "loop": false,
+        "words": {
+          "en": "Works at something, a second way",
+          "zh-CN": "干活，另一种"
+        }
+      },
+      {
+        "id": "work-c",
+        "name": "Work_C",
+        "seconds": 3.667,
+        "loop": false,
+        "words": {
+          "en": "Works at something, a third way",
+          "zh-CN": "干活，第三种"
+        }
+      },
+      {
+        "id": "working-a",
+        "name": "Working_A",
+        "seconds": 1.5,
+        "loop": true,
+        "words": {
+          "en": "Keeps working at something at waist height",
+          "zh-CN": "一直在腰的高度干活"
+        }
+      },
+      {
+        "id": "working-b",
+        "name": "Working_B",
+        "seconds": 2.533,
+        "loop": true,
+        "words": {
+          "en": "Keeps working, a second way",
+          "zh-CN": "一直干活，另一种"
+        }
+      },
+      {
+        "id": "working-c",
+        "name": "Working_C",
+        "seconds": 2,
+        "loop": true,
+        "words": {
+          "en": "Keeps working, a third way",
+          "zh-CN": "一直干活，第三种"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kay Lousberg, KayKit: Character Animations 1.1",
+      "url": "https://kaylousberg.itch.io/kaykit-character-animations",
+      "licence": "CC0-1.0"
+    }
+  ],
+  "licence": "CC0-1.0",
+  "publisher": "emile"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "emile/100style-flapping",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "100STYLE · Flapping",
+    "zh-CN": "100STYLE · 踮着脚，扇着胳膊当翅膀"
+  },
+  "description": {
+    "en": "One way of moving, walked, run and stood in: Flap arms as wings on tiptoes",
+    "zh-CN": "一种走法，走、跑与站着的样子：踮着脚，扇着胳膊当翅膀"
+  },
+  "params": [],
+  "action": {
+    "format": "bvh",
+    "skeleton": "100style",
+    "clips": [
+      {
+        "id": "walk-forward",
+        "name": "Flapping_FW",
+        "file": "walk-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Flap arms as wings on tiptoes, walking forward",
+          "zh-CN": "踮着脚，扇着胳膊当翅膀，向前走"
+        }
+      },
+      {
+        "id": "walk-backward",
+        "name": "Flapping_BW",
+        "file": "walk-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Flap arms as wings on tiptoes, walking backward",
+          "zh-CN": "踮着脚，扇着胳膊当翅膀，倒着走"
+        }
+      },
+      {
+        "id": "walk-sideways",
+        "name": "Flapping_SW",
+        "file": "walk-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Flap arms as wings on tiptoes, walking sideways",
+          "zh-CN": "踮着脚，扇着胳膊当翅膀，横着走"
+        }
+      },
+      {
+        "id": "run-forward",
+        "name": "Flapping_FR",
+        "file": "run-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Flap arms as wings on tiptoes, running forward",
+          "zh-CN": "踮着脚，扇着胳膊当翅膀，向前跑"
+        }
+      },
+      {
+        "id": "run-backward",
+        "name": "Flapping_BR",
+        "file": "run-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Flap arms as wings on tiptoes, running backward",
+          "zh-CN": "踮着脚，扇着胳膊当翅膀，倒着跑"
+        }
+      },
+      {
+        "id": "run-sideways",
+        "name": "Flapping_SR",
+        "file": "run-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Flap arms as wings on tiptoes, running sideways",
+          "zh-CN": "踮着脚，扇着胳膊当翅膀，横着跑"
+        }
+      },
+      {
+        "id": "idle",
+        "name": "Flapping_ID",
+        "file": "idle.bvh",
+        "seconds": 10.734,
+        "loop": false,
+        "words": {
+          "en": "Flap arms as wings on tiptoes, standing in place",
+          "zh-CN": "踮着脚，扇着胳膊当翅膀，原地站着"
+        }
+      },
+      {
+        "id": "changes",
+        "name": "Flapping_TR1",
+        "file": "changes.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Flap arms as wings on tiptoes, changing pace and direction",
+          "zh-CN": "踮着脚，扇着胳膊当翅膀，变速、转向"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The 100STYLE Dataset - Ian Mason",
+      "url": "https://www.ianxmason.com/100style/",
+      "licence": "CC-BY-4.0"
+    }
+  ],
+  "licence": "CC-BY-4.0",
+  "publisher": "emile"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "emile/kaykit-large-flex",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "KayKit · heavy figure, flexing",
+    "zh-CN": "KayKit · 壮汉 · 秀肌肉"
+  },
+  "description": {
+    "en": "A heavy figure flexing its muscles",
+    "zh-CN": "壮汉秀肌肉"
+  },
+  "params": [],
+  "action": {
+    "format": "gltf",
+    "skeleton": "kaykit",
+    "file": "kaykit-large-flex.glb",
+    "clips": [
+      {
+        "id": "flexing",
+        "name": "Flexing",
+        "seconds": 4.3,
+        "loop": false,
+        "words": {
+          "en": "Flexes the muscles, showing off",
+          "zh-CN": "秀肌肉"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kay Lousberg, KayKit: Character Animations 1.1",
+      "url": "https://kaylousberg.itch.io/kaykit-character-animations",
+      "licence": "CC0-1.0"
+    }
+  ],
+  "licence": "CC0-1.0",
+  "publisher": "emile"
+}

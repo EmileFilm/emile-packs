@@ -1,0 +1,117 @@
+{
+  "id": "emile/100style-wildarms",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "100STYLE · Wild Arms",
+    "zh-CN": "100STYLE · 胳膊甩得比平常大很多，几乎往空中出拳"
+  },
+  "description": {
+    "en": "One way of moving, walked, run and stood in: Swing arms much more than normal almost punching into the air",
+    "zh-CN": "一种走法，走、跑与站着的样子：胳膊甩得比平常大很多，几乎往空中出拳"
+  },
+  "params": [],
+  "action": {
+    "format": "bvh",
+    "skeleton": "100style",
+    "clips": [
+      {
+        "id": "walk-forward",
+        "name": "WildArms_FW",
+        "file": "walk-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Swing arms much more than normal almost punching into the air, walking forward",
+          "zh-CN": "胳膊甩得比平常大很多，几乎往空中出拳，向前走"
+        }
+      },
+      {
+        "id": "walk-backward",
+        "name": "WildArms_BW",
+        "file": "walk-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Swing arms much more than normal almost punching into the air, walking backward",
+          "zh-CN": "胳膊甩得比平常大很多，几乎往空中出拳，倒着走"
+        }
+      },
+      {
+        "id": "walk-sideways",
+        "name": "WildArms_SW",
+        "file": "walk-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Swing arms much more than normal almost punching into the air, walking sideways",
+          "zh-CN": "胳膊甩得比平常大很多，几乎往空中出拳，横着走"
+        }
+      },
+      {
+        "id": "run-forward",
+        "name": "WildArms_FR",
+        "file": "run-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Swing arms much more than normal almost punching into the air, running forward",
+          "zh-CN": "胳膊甩得比平常大很多，几乎往空中出拳，向前跑"
+        }
+      },
+      {
+        "id": "run-backward",
+        "name": "WildArms_BR",
+        "file": "run-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Swing arms much more than normal almost punching into the air, running backward",
+          "zh-CN": "胳膊甩得比平常大很多，几乎往空中出拳，倒着跑"
+        }
+      },
+      {
+        "id": "run-sideways",
+        "name": "WildArms_SR",
+        "file": "run-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Swing arms much more than normal almost punching into the air, running sideways",
+          "zh-CN": "胳膊甩得比平常大很多，几乎往空中出拳，横着跑"
+        }
+      },
+      {
+        "id": "idle",
+        "name": "WildArms_ID",
+        "file": "idle.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Swing arms much more than normal almost punching into the air, standing in place",
+          "zh-CN": "胳膊甩得比平常大很多，几乎往空中出拳，原地站着"
+        }
+      },
+      {
+        "id": "changes",
+        "name": "WildArms_TR1",
+        "file": "changes.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Swing arms much more than normal almost punching into the air, changing pace and direction",
+          "zh-CN": "胳膊甩得比平常大很多，几乎往空中出拳，变速、转向"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The 100STYLE Dataset - Ian Mason",
+      "url": "https://www.ianxmason.com/100style/",
+      "licence": "CC-BY-4.0"
+    }
+  ],
+  "licence": "CC-BY-4.0",
+  "publisher": "emile"
+}

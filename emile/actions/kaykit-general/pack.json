@@ -1,0 +1,150 @@
+{
+  "id": "emile/kaykit-general",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "KayKit · everyday reactions",
+    "zh-CN": "KayKit · 日常反应"
+  },
+  "description": {
+    "en": "Standing, getting hit, dying, picking up, throwing: short game-style moves for a medium figure",
+    "zh-CN": "站着、挨打、倒下、捡起、扔：游戏风格的短动作，中等身材"
+  },
+  "params": [],
+  "action": {
+    "format": "gltf",
+    "skeleton": "kaykit",
+    "file": "kaykit-general.glb",
+    "clips": [
+      {
+        "id": "death-a",
+        "name": "Death_A",
+        "seconds": 0.8,
+        "loop": false,
+        "words": {
+          "en": "Falls down dead",
+          "zh-CN": "倒下死去"
+        }
+      },
+      {
+        "id": "death-b",
+        "name": "Death_B",
+        "seconds": 2.633,
+        "loop": false,
+        "words": {
+          "en": "Falls down dead, a longer fall",
+          "zh-CN": "倒下死去，倒得更久"
+        }
+      },
+      {
+        "id": "hit-a",
+        "name": "Hit_A",
+        "seconds": 0.667,
+        "loop": false,
+        "words": {
+          "en": "Flinches from a hit",
+          "zh-CN": "被打中一缩"
+        }
+      },
+      {
+        "id": "hit-b",
+        "name": "Hit_B",
+        "seconds": 0.867,
+        "loop": false,
+        "words": {
+          "en": "Flinches from a hit, a bigger one",
+          "zh-CN": "被打中一缩，幅度更大"
+        }
+      },
+      {
+        "id": "idle-a",
+        "name": "Idle_A",
+        "seconds": 1.067,
+        "loop": true,
+        "words": {
+          "en": "Stands, breathing",
+          "zh-CN": "站着，呼吸"
+        }
+      },
+      {
+        "id": "idle-b",
+        "name": "Idle_B",
+        "seconds": 2.133,
+        "loop": true,
+        "words": {
+          "en": "Stands and looks around",
+          "zh-CN": "站着左右看"
+        }
+      },
+      {
+        "id": "interact",
+        "name": "Interact",
+        "seconds": 1.3,
+        "loop": false,
+        "words": {
+          "en": "Reaches forward and presses or takes something at chest height",
+          "zh-CN": "向前伸手，按或拿胸口高度的东西"
+        }
+      },
+      {
+        "id": "pickup",
+        "name": "PickUp",
+        "seconds": 1.3,
+        "loop": false,
+        "words": {
+          "en": "Bends and picks something up from the ground",
+          "zh-CN": "弯腰从地上捡起东西"
+        }
+      },
+      {
+        "id": "spawn-air",
+        "name": "Spawn_Air",
+        "seconds": 1.3,
+        "loop": false,
+        "words": {
+          "en": "Drops in from the air and lands",
+          "zh-CN": "从空中落下着地"
+        }
+      },
+      {
+        "id": "spawn-ground",
+        "name": "Spawn_Ground",
+        "seconds": 1.3,
+        "loop": false,
+        "words": {
+          "en": "Rises up out of the ground",
+          "zh-CN": "从地下冒出来"
+        }
+      },
+      {
+        "id": "throw",
+        "name": "Throw",
+        "seconds": 1.367,
+        "loop": false,
+        "words": {
+          "en": "Throws something forward",
+          "zh-CN": "向前扔出东西"
+        }
+      },
+      {
+        "id": "use-item",
+        "name": "Use_Item",
+        "seconds": 1.6,
+        "loop": false,
+        "words": {
+          "en": "Uses something held in the hand",
+          "zh-CN": "使用手里拿着的东西"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kay Lousberg, KayKit: Character Animations 1.1",
+      "url": "https://kaylousberg.itch.io/kaykit-character-animations",
+      "licence": "CC0-1.0"
+    }
+  ],
+  "licence": "CC0-1.0",
+  "publisher": "emile"
+}

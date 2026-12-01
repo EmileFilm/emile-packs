@@ -1,0 +1,70 @@
+{
+  "id": "emile/kaykit-large-dodge",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "KayKit · heavy figure, dodges",
+    "zh-CN": "KayKit · 壮汉 · 闪避"
+  },
+  "description": {
+    "en": "A heavy figure dodging in four directions",
+    "zh-CN": "壮汉向四个方向闪避"
+  },
+  "params": [],
+  "action": {
+    "format": "gltf",
+    "skeleton": "kaykit",
+    "file": "kaykit-large-dodge.glb",
+    "clips": [
+      {
+        "id": "dodge-backwards",
+        "name": "Dodge_Backwards",
+        "seconds": 0.333,
+        "loop": false,
+        "words": {
+          "en": "Dodges quickly backward",
+          "zh-CN": "快速向后闪"
+        }
+      },
+      {
+        "id": "dodge-forward",
+        "name": "Dodge_Forward",
+        "seconds": 0.333,
+        "loop": false,
+        "words": {
+          "en": "Dodges quickly forward",
+          "zh-CN": "快速向前闪"
+        }
+      },
+      {
+        "id": "dodge-left",
+        "name": "Dodge_Left",
+        "seconds": 0.333,
+        "loop": false,
+        "words": {
+          "en": "Dodges quickly to the left",
+          "zh-CN": "快速向左闪"
+        }
+      },
+      {
+        "id": "dodge-right",
+        "name": "Dodge_Right",
+        "seconds": 0.333,
+        "loop": false,
+        "words": {
+          "en": "Dodges quickly to the right",
+          "zh-CN": "快速向右闪"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kay Lousberg, KayKit: Character Animations 1.1",
+      "url": "https://kaylousberg.itch.io/kaykit-character-animations",
+      "licence": "CC0-1.0"
+    }
+  ],
+  "licence": "CC0-1.0",
+  "publisher": "emile"
+}

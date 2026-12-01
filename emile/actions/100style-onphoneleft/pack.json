@@ -1,0 +1,117 @@
+{
+  "id": "emile/100style-onphoneleft",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "100STYLE · On Phone Left",
+    "zh-CN": "100STYLE · 左手拿着手机"
+  },
+  "description": {
+    "en": "One way of moving, walked, run and stood in: Holding phone in left",
+    "zh-CN": "一种走法，走、跑与站着的样子：左手拿着手机"
+  },
+  "params": [],
+  "action": {
+    "format": "bvh",
+    "skeleton": "100style",
+    "clips": [
+      {
+        "id": "walk-forward",
+        "name": "OnPhoneLeft_FW",
+        "file": "walk-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Holding phone in left, walking forward",
+          "zh-CN": "左手拿着手机，向前走"
+        }
+      },
+      {
+        "id": "walk-backward",
+        "name": "OnPhoneLeft_BW",
+        "file": "walk-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Holding phone in left, walking backward",
+          "zh-CN": "左手拿着手机，倒着走"
+        }
+      },
+      {
+        "id": "walk-sideways",
+        "name": "OnPhoneLeft_SW",
+        "file": "walk-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Holding phone in left, walking sideways",
+          "zh-CN": "左手拿着手机，横着走"
+        }
+      },
+      {
+        "id": "run-forward",
+        "name": "OnPhoneLeft_FR",
+        "file": "run-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Holding phone in left, running forward",
+          "zh-CN": "左手拿着手机，向前跑"
+        }
+      },
+      {
+        "id": "run-backward",
+        "name": "OnPhoneLeft_BR",
+        "file": "run-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Holding phone in left, running backward",
+          "zh-CN": "左手拿着手机，倒着跑"
+        }
+      },
+      {
+        "id": "run-sideways",
+        "name": "OnPhoneLeft_SR",
+        "file": "run-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Holding phone in left, running sideways",
+          "zh-CN": "左手拿着手机，横着跑"
+        }
+      },
+      {
+        "id": "idle",
+        "name": "OnPhoneLeft_ID",
+        "file": "idle.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Holding phone in left, standing in place",
+          "zh-CN": "左手拿着手机，原地站着"
+        }
+      },
+      {
+        "id": "changes",
+        "name": "OnPhoneLeft_TR1",
+        "file": "changes.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Holding phone in left, changing pace and direction",
+          "zh-CN": "左手拿着手机，变速、转向"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The 100STYLE Dataset - Ian Mason",
+      "url": "https://www.ianxmason.com/100style/",
+      "licence": "CC-BY-4.0"
+    }
+  ],
+  "licence": "CC-BY-4.0",
+  "publisher": "emile"
+}

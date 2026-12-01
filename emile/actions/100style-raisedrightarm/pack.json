@@ -1,0 +1,117 @@
+{
+  "id": "emile/100style-raisedrightarm",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "100STYLE · Raised Right Arm",
+    "zh-CN": "100STYLE · 右臂侧平举"
+  },
+  "description": {
+    "en": "One way of moving, walked, run and stood in: Raise right arm perpendicular to body",
+    "zh-CN": "一种走法，走、跑与站着的样子：右臂侧平举"
+  },
+  "params": [],
+  "action": {
+    "format": "bvh",
+    "skeleton": "100style",
+    "clips": [
+      {
+        "id": "walk-forward",
+        "name": "RaisedRightArm_FW",
+        "file": "walk-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Raise right arm perpendicular to body, walking forward",
+          "zh-CN": "右臂侧平举，向前走"
+        }
+      },
+      {
+        "id": "walk-backward",
+        "name": "RaisedRightArm_BW",
+        "file": "walk-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Raise right arm perpendicular to body, walking backward",
+          "zh-CN": "右臂侧平举，倒着走"
+        }
+      },
+      {
+        "id": "walk-sideways",
+        "name": "RaisedRightArm_SW",
+        "file": "walk-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Raise right arm perpendicular to body, walking sideways",
+          "zh-CN": "右臂侧平举，横着走"
+        }
+      },
+      {
+        "id": "run-forward",
+        "name": "RaisedRightArm_FR",
+        "file": "run-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Raise right arm perpendicular to body, running forward",
+          "zh-CN": "右臂侧平举，向前跑"
+        }
+      },
+      {
+        "id": "run-backward",
+        "name": "RaisedRightArm_BR",
+        "file": "run-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Raise right arm perpendicular to body, running backward",
+          "zh-CN": "右臂侧平举，倒着跑"
+        }
+      },
+      {
+        "id": "run-sideways",
+        "name": "RaisedRightArm_SR",
+        "file": "run-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Raise right arm perpendicular to body, running sideways",
+          "zh-CN": "右臂侧平举，横着跑"
+        }
+      },
+      {
+        "id": "idle",
+        "name": "RaisedRightArm_ID",
+        "file": "idle.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Raise right arm perpendicular to body, standing in place",
+          "zh-CN": "右臂侧平举，原地站着"
+        }
+      },
+      {
+        "id": "changes",
+        "name": "RaisedRightArm_TR1",
+        "file": "changes.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Raise right arm perpendicular to body, changing pace and direction",
+          "zh-CN": "右臂侧平举，变速、转向"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The 100STYLE Dataset - Ian Mason",
+      "url": "https://www.ianxmason.com/100style/",
+      "licence": "CC-BY-4.0"
+    }
+  ],
+  "licence": "CC-BY-4.0",
+  "publisher": "emile"
+}

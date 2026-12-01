@@ -1,0 +1,450 @@
+{
+  "id": "emile/quaternius-work-and-fight",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "Quaternius · work, gestures, sword",
+    "zh-CN": "Quaternius · 干活、手势、剑"
+  },
+  "description": {
+    "en": "Farming, carrying, climbing, nodding and shaking the head, phone calls, sword and shield combos, zombies",
+    "zh-CN": "种地、搬东西、攀爬、点头摇头、打电话、剑盾连招、僵尸"
+  },
+  "params": [],
+  "action": {
+    "format": "gltf",
+    "skeleton": "quaternius",
+    "file": "quaternius-work-and-fight.glb",
+    "clips": [
+      {
+        "id": "chest-open",
+        "name": "Chest_Open",
+        "seconds": 1.367,
+        "loop": false,
+        "words": {
+          "en": "Bends and lifts open a lid in front of it",
+          "zh-CN": "弯腰掀开面前的箱盖"
+        }
+      },
+      {
+        "id": "climbup-1m",
+        "name": "ClimbUp_1m",
+        "seconds": 0.667,
+        "loop": false,
+        "words": {
+          "en": "Climbs up onto a ledge about a metre high",
+          "zh-CN": "爬上一米来高的台子"
+        }
+      },
+      {
+        "id": "consume",
+        "name": "Consume",
+        "seconds": 1.333,
+        "loop": false,
+        "words": {
+          "en": "Brings something to the mouth and eats or drinks it",
+          "zh-CN": "把东西送到嘴边吃或喝"
+        }
+      },
+      {
+        "id": "farm-harvest",
+        "name": "Farm_Harvest",
+        "seconds": 2.5,
+        "loop": false,
+        "words": {
+          "en": "Bends down and pulls a crop from the ground",
+          "zh-CN": "弯腰从地里拔起作物"
+        }
+      },
+      {
+        "id": "farm-plantseed",
+        "name": "Farm_PlantSeed",
+        "seconds": 2.767,
+        "loop": false,
+        "words": {
+          "en": "Kneels and plants a seed in the ground",
+          "zh-CN": "蹲下往地里种种子"
+        }
+      },
+      {
+        "id": "farm-watering",
+        "name": "Farm_Watering",
+        "seconds": 3.8,
+        "loop": false,
+        "words": {
+          "en": "Waters the ground with a can",
+          "zh-CN": "拿水壶浇地"
+        }
+      },
+      {
+        "id": "hit-knockback",
+        "name": "Hit_Knockback",
+        "seconds": 0.833,
+        "loop": false,
+        "words": {
+          "en": "Is struck hard and knocked back a step",
+          "zh-CN": "被重击，往后退一步"
+        }
+      },
+      {
+        "id": "idle-foldarms-loop",
+        "name": "Idle_FoldArms_Loop",
+        "seconds": 2.5,
+        "loop": true,
+        "words": {
+          "en": "Stands with arms folded, waiting",
+          "zh-CN": "抱着胳膊站着等"
+        }
+      },
+      {
+        "id": "idle-lantern-loop",
+        "name": "Idle_Lantern_Loop",
+        "seconds": 2.5,
+        "loop": true,
+        "words": {
+          "en": "Stands holding a lantern out",
+          "zh-CN": "站着，提着灯笼"
+        }
+      },
+      {
+        "id": "idle-no-loop",
+        "name": "Idle_No_Loop",
+        "seconds": 2.5,
+        "loop": true,
+        "words": {
+          "en": "Stands shaking the head, no",
+          "zh-CN": "站着摇头，不"
+        }
+      },
+      {
+        "id": "idle-rail-call",
+        "name": "Idle_Rail_Call",
+        "seconds": 2.5,
+        "loop": false,
+        "words": {
+          "en": "Leans on a rail and calls out, a hand to the mouth",
+          "zh-CN": "靠着栏杆，手拢在嘴边喊"
+        }
+      },
+      {
+        "id": "idle-rail-loop",
+        "name": "Idle_Rail_Loop",
+        "seconds": 2.5,
+        "loop": true,
+        "words": {
+          "en": "Leans on a rail, resting",
+          "zh-CN": "靠着栏杆休息"
+        }
+      },
+      {
+        "id": "idle-shield-break",
+        "name": "Idle_Shield_Break",
+        "seconds": 1.067,
+        "loop": false,
+        "words": {
+          "en": "Shield is broken by a blow, staggering",
+          "zh-CN": "盾被打破，踉跄"
+        }
+      },
+      {
+        "id": "idle-shield-loop",
+        "name": "Idle_Shield_Loop",
+        "seconds": 2.5,
+        "loop": true,
+        "words": {
+          "en": "Stands behind a raised shield",
+          "zh-CN": "举盾站着"
+        }
+      },
+      {
+        "id": "idle-talkingphone-loop",
+        "name": "Idle_TalkingPhone_Loop",
+        "seconds": 2.933,
+        "loop": true,
+        "words": {
+          "en": "Stands talking on a phone held to the ear",
+          "zh-CN": "站着打电话，手机贴在耳边"
+        }
+      },
+      {
+        "id": "laytoidle",
+        "name": "LayToIdle",
+        "seconds": 1.533,
+        "loop": false,
+        "words": {
+          "en": "Gets up from lying on the ground to standing",
+          "zh-CN": "从躺在地上起身站好"
+        }
+      },
+      {
+        "id": "melee-hook",
+        "name": "Melee_Hook",
+        "seconds": 0.467,
+        "loop": false,
+        "words": {
+          "en": "Throws a hook punch",
+          "zh-CN": "打出一记勾拳"
+        }
+      },
+      {
+        "id": "melee-hook-rec",
+        "name": "Melee_Hook_Rec",
+        "seconds": 0.6,
+        "loop": false,
+        "words": {
+          "en": "Recovers to guard after a hook",
+          "zh-CN": "勾拳后收回护架"
+        }
+      },
+      {
+        "id": "ninjajump-idle-loop",
+        "name": "NinjaJump_Idle_Loop",
+        "seconds": 2,
+        "loop": true,
+        "words": {
+          "en": "In the air in a high acrobatic jump",
+          "zh-CN": "高高跃起在空中，杂技式的跳"
+        }
+      },
+      {
+        "id": "ninjajump-land",
+        "name": "NinjaJump_Land",
+        "seconds": 1.267,
+        "loop": false,
+        "words": {
+          "en": "Lands lightly from a high jump",
+          "zh-CN": "从高跳中轻巧落地"
+        }
+      },
+      {
+        "id": "ninjajump-start",
+        "name": "NinjaJump_Start",
+        "seconds": 0.967,
+        "loop": false,
+        "words": {
+          "en": "Springs up into a high acrobatic jump",
+          "zh-CN": "弹起，高高跃起"
+        }
+      },
+      {
+        "id": "overhandthrow",
+        "name": "OverhandThrow",
+        "seconds": 1.333,
+        "loop": false,
+        "words": {
+          "en": "Throws something overhand, far",
+          "zh-CN": "举过头顶，用力把东西扔远"
+        }
+      },
+      {
+        "id": "shield-dash",
+        "name": "Shield_Dash",
+        "seconds": 1.1,
+        "loop": false,
+        "words": {
+          "en": "Charges forward behind a shield",
+          "zh-CN": "举盾向前冲撞"
+        }
+      },
+      {
+        "id": "shield-oneshot",
+        "name": "Shield_OneShot",
+        "seconds": 0.833,
+        "loop": false,
+        "words": {
+          "en": "Bashes forward once with a shield",
+          "zh-CN": "用盾向前猛击一下"
+        }
+      },
+      {
+        "id": "slide-exit",
+        "name": "Slide_Exit",
+        "seconds": 0.5,
+        "loop": false,
+        "words": {
+          "en": "Comes up out of a slide",
+          "zh-CN": "滑铲后起身"
+        }
+      },
+      {
+        "id": "slide-loop",
+        "name": "Slide_Loop",
+        "seconds": 2,
+        "loop": true,
+        "words": {
+          "en": "Slides along the ground, low",
+          "zh-CN": "贴地滑行"
+        }
+      },
+      {
+        "id": "slide-start",
+        "name": "Slide_Start",
+        "seconds": 0.833,
+        "loop": false,
+        "words": {
+          "en": "Drops into a slide while running",
+          "zh-CN": "跑动中下滑"
+        }
+      },
+      {
+        "id": "sword-block",
+        "name": "Sword_Block",
+        "seconds": 1.233,
+        "loop": false,
+        "words": {
+          "en": "Raises a sword to block",
+          "zh-CN": "举剑格挡"
+        }
+      },
+      {
+        "id": "sword-dash",
+        "name": "Sword_Dash",
+        "seconds": 1.567,
+        "loop": false,
+        "words": {
+          "en": "Dashes forward with a sword thrust",
+          "zh-CN": "持剑向前突刺"
+        }
+      },
+      {
+        "id": "sword-heavy-combo",
+        "name": "Sword_Heavy_Combo",
+        "seconds": 4.333,
+        "loop": false,
+        "words": {
+          "en": "A long combination of heavy sword strikes",
+          "zh-CN": "一长串重剑连击"
+        }
+      },
+      {
+        "id": "sword-regular-a",
+        "name": "Sword_Regular_A",
+        "seconds": 0.433,
+        "loop": false,
+        "words": {
+          "en": "A quick sword strike, the first of a combo",
+          "zh-CN": "一记快剑，连击的第一下"
+        }
+      },
+      {
+        "id": "sword-regular-a-rec",
+        "name": "Sword_Regular_A_Rec",
+        "seconds": 0.967,
+        "loop": false,
+        "words": {
+          "en": "Recovers after the first sword strike",
+          "zh-CN": "第一剑后收势"
+        }
+      },
+      {
+        "id": "sword-regular-b",
+        "name": "Sword_Regular_B",
+        "seconds": 0.533,
+        "loop": false,
+        "words": {
+          "en": "A second sword strike, swinging back",
+          "zh-CN": "第二剑，回砍"
+        }
+      },
+      {
+        "id": "sword-regular-b-rec",
+        "name": "Sword_Regular_B_Rec",
+        "seconds": 1.033,
+        "loop": false,
+        "words": {
+          "en": "Recovers after the second sword strike",
+          "zh-CN": "第二剑后收势"
+        }
+      },
+      {
+        "id": "sword-regular-c",
+        "name": "Sword_Regular_C",
+        "seconds": 2,
+        "loop": false,
+        "words": {
+          "en": "A finishing sword strike",
+          "zh-CN": "收尾的一剑"
+        }
+      },
+      {
+        "id": "sword-regular-combo",
+        "name": "Sword_Regular_Combo",
+        "seconds": 3,
+        "loop": false,
+        "words": {
+          "en": "Three sword strikes in a row",
+          "zh-CN": "连砍三剑"
+        }
+      },
+      {
+        "id": "treechopping-loop",
+        "name": "TreeChopping_Loop",
+        "seconds": 0.967,
+        "loop": true,
+        "words": {
+          "en": "Chops at a tree with an axe, again and again",
+          "zh-CN": "拿斧头一下下砍树"
+        }
+      },
+      {
+        "id": "walk-carry-loop",
+        "name": "Walk_Carry_Loop",
+        "seconds": 2,
+        "loop": true,
+        "words": {
+          "en": "Walks forward carrying something in both arms",
+          "zh-CN": "双手抱着东西向前走"
+        }
+      },
+      {
+        "id": "yes",
+        "name": "Yes",
+        "seconds": 2.5,
+        "loop": false,
+        "words": {
+          "en": "Nods yes",
+          "zh-CN": "点头，是"
+        }
+      },
+      {
+        "id": "zombie-idle-loop",
+        "name": "Zombie_Idle_Loop",
+        "seconds": 1.333,
+        "loop": true,
+        "words": {
+          "en": "Stands slumped and swaying like a zombie",
+          "zh-CN": "像僵尸一样耷拉着摇晃"
+        }
+      },
+      {
+        "id": "zombie-scratch",
+        "name": "Zombie_Scratch",
+        "seconds": 1.8,
+        "loop": false,
+        "words": {
+          "en": "Claws forward like a zombie",
+          "zh-CN": "像僵尸一样向前抓"
+        }
+      },
+      {
+        "id": "zombie-walk-fwd-loop",
+        "name": "Zombie_Walk_Fwd_Loop",
+        "seconds": 1.333,
+        "loop": true,
+        "words": {
+          "en": "Shambles forward like a zombie",
+          "zh-CN": "像僵尸一样拖着脚向前走"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Quaternius, Universal Animation Library 2 (Standard)",
+      "url": "https://quaternius.itch.io/universal-animation-library-2",
+      "licence": "CC0-1.0"
+    }
+  ],
+  "licence": "CC0-1.0",
+  "publisher": "emile"
+}

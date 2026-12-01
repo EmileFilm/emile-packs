@@ -1,0 +1,220 @@
+{
+  "id": "emile/kaykit-ranged",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "KayKit · guns, bows, magic",
+    "zh-CN": "KayKit · 枪、弓、魔法"
+  },
+  "description": {
+    "en": "Aiming, shooting and reloading guns, drawing a bow, casting spells",
+    "zh-CN": "举枪、射击、换弹，拉弓，施法"
+  },
+  "params": [],
+  "action": {
+    "format": "gltf",
+    "skeleton": "kaykit",
+    "file": "kaykit-ranged.glb",
+    "clips": [
+      {
+        "id": "ranged-1h-aiming",
+        "name": "Ranged_1H_Aiming",
+        "seconds": 1.067,
+        "loop": true,
+        "words": {
+          "en": "Aims a one-handed gun",
+          "zh-CN": "单手举枪瞄准"
+        }
+      },
+      {
+        "id": "ranged-1h-reload",
+        "name": "Ranged_1H_Reload",
+        "seconds": 1.167,
+        "loop": false,
+        "words": {
+          "en": "Reloads a one-handed gun",
+          "zh-CN": "给单手枪换弹"
+        }
+      },
+      {
+        "id": "ranged-1h-shoot",
+        "name": "Ranged_1H_Shoot",
+        "seconds": 1.067,
+        "loop": false,
+        "words": {
+          "en": "Fires a one-handed gun once",
+          "zh-CN": "单手枪开一枪"
+        }
+      },
+      {
+        "id": "ranged-1h-shooting",
+        "name": "Ranged_1H_Shooting",
+        "seconds": 1.6,
+        "loop": true,
+        "words": {
+          "en": "Keeps firing a one-handed gun",
+          "zh-CN": "单手枪连续射击"
+        }
+      },
+      {
+        "id": "ranged-2h-aiming",
+        "name": "Ranged_2H_Aiming",
+        "seconds": 1.6,
+        "loop": true,
+        "words": {
+          "en": "Aims a rifle",
+          "zh-CN": "端步枪瞄准"
+        }
+      },
+      {
+        "id": "ranged-2h-reload",
+        "name": "Ranged_2H_Reload",
+        "seconds": 1.6,
+        "loop": false,
+        "words": {
+          "en": "Reloads a rifle",
+          "zh-CN": "给步枪换弹"
+        }
+      },
+      {
+        "id": "ranged-2h-shoot",
+        "name": "Ranged_2H_Shoot",
+        "seconds": 1.067,
+        "loop": false,
+        "words": {
+          "en": "Fires a rifle once",
+          "zh-CN": "步枪开一枪"
+        }
+      },
+      {
+        "id": "ranged-2h-shooting",
+        "name": "Ranged_2H_Shooting",
+        "seconds": 1.067,
+        "loop": true,
+        "words": {
+          "en": "Keeps firing a rifle",
+          "zh-CN": "步枪连续射击"
+        }
+      },
+      {
+        "id": "ranged-bow-aiming-idle",
+        "name": "Ranged_Bow_Aiming_Idle",
+        "seconds": 1.833,
+        "loop": true,
+        "words": {
+          "en": "Holds a drawn bow, aiming",
+          "zh-CN": "拉满弓瞄准"
+        }
+      },
+      {
+        "id": "ranged-bow-draw",
+        "name": "Ranged_Bow_Draw",
+        "seconds": 1.333,
+        "loop": false,
+        "words": {
+          "en": "Draws a bow",
+          "zh-CN": "拉弓"
+        }
+      },
+      {
+        "id": "ranged-bow-draw-up",
+        "name": "Ranged_Bow_Draw_Up",
+        "seconds": 1.333,
+        "loop": false,
+        "words": {
+          "en": "Draws a bow aimed upward",
+          "zh-CN": "朝上拉弓"
+        }
+      },
+      {
+        "id": "ranged-bow-idle",
+        "name": "Ranged_Bow_Idle",
+        "seconds": 1.567,
+        "loop": true,
+        "words": {
+          "en": "Stands holding a bow",
+          "zh-CN": "拿着弓站着"
+        }
+      },
+      {
+        "id": "ranged-bow-release",
+        "name": "Ranged_Bow_Release",
+        "seconds": 1.333,
+        "loop": false,
+        "words": {
+          "en": "Releases an arrow",
+          "zh-CN": "放箭"
+        }
+      },
+      {
+        "id": "ranged-bow-release-up",
+        "name": "Ranged_Bow_Release_Up",
+        "seconds": 1.367,
+        "loop": false,
+        "words": {
+          "en": "Releases an arrow upward",
+          "zh-CN": "朝上放箭"
+        }
+      },
+      {
+        "id": "ranged-magic-raise",
+        "name": "Ranged_Magic_Raise",
+        "seconds": 2.1,
+        "loop": false,
+        "words": {
+          "en": "Raises both hands, calling up magic",
+          "zh-CN": "举起双手，召唤魔法"
+        }
+      },
+      {
+        "id": "ranged-magic-shoot",
+        "name": "Ranged_Magic_Shoot",
+        "seconds": 0.933,
+        "loop": false,
+        "words": {
+          "en": "Throws a spell forward",
+          "zh-CN": "向前甩出一道法术"
+        }
+      },
+      {
+        "id": "ranged-magic-spellcasting",
+        "name": "Ranged_Magic_Spellcasting",
+        "seconds": 0.667,
+        "loop": true,
+        "words": {
+          "en": "Casts a spell, hands working",
+          "zh-CN": "双手比划着施法"
+        }
+      },
+      {
+        "id": "ranged-magic-spellcasting-long",
+        "name": "Ranged_Magic_Spellcasting_Long",
+        "seconds": 2.533,
+        "loop": false,
+        "words": {
+          "en": "Casts a long spell",
+          "zh-CN": "施一个长法术"
+        }
+      },
+      {
+        "id": "ranged-magic-summon",
+        "name": "Ranged_Magic_Summon",
+        "seconds": 4.3,
+        "loop": false,
+        "words": {
+          "en": "Summons something from the ground, arms rising",
+          "zh-CN": "双臂上扬，从地下召唤"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kay Lousberg, KayKit: Character Animations 1.1",
+      "url": "https://kaylousberg.itch.io/kaykit-character-animations",
+      "licence": "CC0-1.0"
+    }
+  ],
+  "licence": "CC0-1.0",
+  "publisher": "emile"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "emile/100style-swat",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "100STYLE · Swat",
+    "zh-CN": "100STYLE · 像端着步枪突入房子"
+  },
+  "description": {
+    "en": "One way of moving, walked, run and stood in: As if holding a rifle and raiding a building",
+    "zh-CN": "一种走法，走、跑与站着的样子：像端着步枪突入房子"
+  },
+  "params": [],
+  "action": {
+    "format": "bvh",
+    "skeleton": "100style",
+    "clips": [
+      {
+        "id": "walk-forward",
+        "name": "Swat_FW",
+        "file": "walk-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "As if holding a rifle and raiding a building, walking forward",
+          "zh-CN": "像端着步枪突入房子，向前走"
+        }
+      },
+      {
+        "id": "walk-backward",
+        "name": "Swat_BW",
+        "file": "walk-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "As if holding a rifle and raiding a building, walking backward",
+          "zh-CN": "像端着步枪突入房子，倒着走"
+        }
+      },
+      {
+        "id": "walk-sideways",
+        "name": "Swat_SW",
+        "file": "walk-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "As if holding a rifle and raiding a building, walking sideways",
+          "zh-CN": "像端着步枪突入房子，横着走"
+        }
+      },
+      {
+        "id": "run-forward",
+        "name": "Swat_FR",
+        "file": "run-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "As if holding a rifle and raiding a building, running forward",
+          "zh-CN": "像端着步枪突入房子，向前跑"
+        }
+      },
+      {
+        "id": "run-backward",
+        "name": "Swat_BR",
+        "file": "run-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "As if holding a rifle and raiding a building, running backward",
+          "zh-CN": "像端着步枪突入房子，倒着跑"
+        }
+      },
+      {
+        "id": "run-sideways",
+        "name": "Swat_SR",
+        "file": "run-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "As if holding a rifle and raiding a building, running sideways",
+          "zh-CN": "像端着步枪突入房子，横着跑"
+        }
+      },
+      {
+        "id": "idle",
+        "name": "Swat_ID",
+        "file": "idle.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "As if holding a rifle and raiding a building, standing in place",
+          "zh-CN": "像端着步枪突入房子，原地站着"
+        }
+      },
+      {
+        "id": "changes",
+        "name": "Swat_TR1",
+        "file": "changes.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "As if holding a rifle and raiding a building, changing pace and direction",
+          "zh-CN": "像端着步枪突入房子，变速、转向"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The 100STYLE Dataset - Ian Mason",
+      "url": "https://www.ianxmason.com/100style/",
+      "licence": "CC-BY-4.0"
+    }
+  ],
+  "licence": "CC-BY-4.0",
+  "publisher": "emile"
+}

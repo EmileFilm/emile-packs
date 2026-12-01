@@ -1,0 +1,117 @@
+{
+  "id": "emile/100style-strutting",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "100STYLE · Strutting",
+    "zh-CN": "100STYLE · 大摇大摆，微后仰，胳膊自由地甩"
+  },
+  "description": {
+    "en": "One way of moving, walked, run and stood in: With swagger leant slightly back arms swinging freely",
+    "zh-CN": "一种走法，走、跑与站着的样子：大摇大摆，微后仰，胳膊自由地甩"
+  },
+  "params": [],
+  "action": {
+    "format": "bvh",
+    "skeleton": "100style",
+    "clips": [
+      {
+        "id": "walk-forward",
+        "name": "Strutting_FW",
+        "file": "walk-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "With swagger leant slightly back arms swinging freely, walking forward",
+          "zh-CN": "大摇大摆，微后仰，胳膊自由地甩，向前走"
+        }
+      },
+      {
+        "id": "walk-backward",
+        "name": "Strutting_BW",
+        "file": "walk-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "With swagger leant slightly back arms swinging freely, walking backward",
+          "zh-CN": "大摇大摆，微后仰，胳膊自由地甩，倒着走"
+        }
+      },
+      {
+        "id": "walk-sideways",
+        "name": "Strutting_SW",
+        "file": "walk-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "With swagger leant slightly back arms swinging freely, walking sideways",
+          "zh-CN": "大摇大摆，微后仰，胳膊自由地甩，横着走"
+        }
+      },
+      {
+        "id": "run-forward",
+        "name": "Strutting_FR",
+        "file": "run-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "With swagger leant slightly back arms swinging freely, running forward",
+          "zh-CN": "大摇大摆，微后仰，胳膊自由地甩，向前跑"
+        }
+      },
+      {
+        "id": "run-backward",
+        "name": "Strutting_BR",
+        "file": "run-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "With swagger leant slightly back arms swinging freely, running backward",
+          "zh-CN": "大摇大摆，微后仰，胳膊自由地甩，倒着跑"
+        }
+      },
+      {
+        "id": "run-sideways",
+        "name": "Strutting_SR",
+        "file": "run-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "With swagger leant slightly back arms swinging freely, running sideways",
+          "zh-CN": "大摇大摆，微后仰，胳膊自由地甩，横着跑"
+        }
+      },
+      {
+        "id": "idle",
+        "name": "Strutting_ID",
+        "file": "idle.bvh",
+        "seconds": 10.6,
+        "loop": false,
+        "words": {
+          "en": "With swagger leant slightly back arms swinging freely, standing in place",
+          "zh-CN": "大摇大摆，微后仰，胳膊自由地甩，原地站着"
+        }
+      },
+      {
+        "id": "changes",
+        "name": "Strutting_TR1",
+        "file": "changes.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "With swagger leant slightly back arms swinging freely, changing pace and direction",
+          "zh-CN": "大摇大摆，微后仰，胳膊自由地甩，变速、转向"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The 100STYLE Dataset - Ian Mason",
+      "url": "https://www.ianxmason.com/100style/",
+      "licence": "CC-BY-4.0"
+    }
+  ],
+  "licence": "CC-BY-4.0",
+  "publisher": "emile"
+}

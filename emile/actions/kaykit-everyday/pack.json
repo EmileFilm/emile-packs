@@ -1,0 +1,160 @@
+{
+  "id": "emile/kaykit-everyday",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "KayKit · sit, lie, cheer",
+    "zh-CN": "KayKit · 坐、躺、欢呼"
+  },
+  "description": {
+    "en": "Sitting on a chair or the floor, lying down and getting up, waving, cheering, exercise",
+    "zh-CN": "坐椅子或地上、躺下与起身、挥手、欢呼、锻炼"
+  },
+  "params": [],
+  "action": {
+    "format": "gltf",
+    "skeleton": "kaykit",
+    "file": "kaykit-everyday.glb",
+    "clips": [
+      {
+        "id": "cheering",
+        "name": "Cheering",
+        "seconds": 1.667,
+        "loop": true,
+        "words": {
+          "en": "Cheers with both arms up",
+          "zh-CN": "双臂举起欢呼"
+        }
+      },
+      {
+        "id": "lie-down",
+        "name": "Lie_Down",
+        "seconds": 3,
+        "loop": false,
+        "words": {
+          "en": "Lies down on the ground",
+          "zh-CN": "躺到地上"
+        }
+      },
+      {
+        "id": "lie-idle",
+        "name": "Lie_Idle",
+        "seconds": 2.667,
+        "loop": true,
+        "words": {
+          "en": "Lies on the ground, resting",
+          "zh-CN": "躺在地上休息"
+        }
+      },
+      {
+        "id": "lie-standup",
+        "name": "Lie_StandUp",
+        "seconds": 2.333,
+        "loop": false,
+        "words": {
+          "en": "Gets up from lying down",
+          "zh-CN": "从躺着起身"
+        }
+      },
+      {
+        "id": "push-ups",
+        "name": "Push_Ups",
+        "seconds": 1.033,
+        "loop": true,
+        "words": {
+          "en": "Does push-ups",
+          "zh-CN": "做俯卧撑"
+        }
+      },
+      {
+        "id": "sit-chair-down",
+        "name": "Sit_Chair_Down",
+        "seconds": 0.8,
+        "loop": false,
+        "words": {
+          "en": "Sits down on a chair",
+          "zh-CN": "坐到椅子上"
+        }
+      },
+      {
+        "id": "sit-chair-idle",
+        "name": "Sit_Chair_Idle",
+        "seconds": 3.6,
+        "loop": true,
+        "words": {
+          "en": "Sits on a chair",
+          "zh-CN": "坐在椅子上"
+        }
+      },
+      {
+        "id": "sit-chair-standup",
+        "name": "Sit_Chair_StandUp",
+        "seconds": 0.8,
+        "loop": false,
+        "words": {
+          "en": "Stands up from a chair",
+          "zh-CN": "从椅子上站起来"
+        }
+      },
+      {
+        "id": "sit-floor-down",
+        "name": "Sit_Floor_Down",
+        "seconds": 1,
+        "loop": false,
+        "words": {
+          "en": "Sits down on the floor",
+          "zh-CN": "坐到地上"
+        }
+      },
+      {
+        "id": "sit-floor-idle",
+        "name": "Sit_Floor_Idle",
+        "seconds": 4,
+        "loop": true,
+        "words": {
+          "en": "Sits on the floor",
+          "zh-CN": "坐在地上"
+        }
+      },
+      {
+        "id": "sit-floor-standup",
+        "name": "Sit_Floor_StandUp",
+        "seconds": 1.133,
+        "loop": false,
+        "words": {
+          "en": "Gets up from sitting on the floor",
+          "zh-CN": "从地上站起来"
+        }
+      },
+      {
+        "id": "sit-ups",
+        "name": "Sit_Ups",
+        "seconds": 1.733,
+        "loop": true,
+        "words": {
+          "en": "Does sit-ups",
+          "zh-CN": "做仰卧起坐"
+        }
+      },
+      {
+        "id": "waving",
+        "name": "Waving",
+        "seconds": 2.133,
+        "loop": true,
+        "words": {
+          "en": "Waves a hand",
+          "zh-CN": "挥手"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kay Lousberg, KayKit: Character Animations 1.1",
+      "url": "https://kaylousberg.itch.io/kaykit-character-animations",
+      "licence": "CC0-1.0"
+    }
+  ],
+  "licence": "CC0-1.0",
+  "publisher": "emile"
+}

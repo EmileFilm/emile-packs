@@ -1,0 +1,120 @@
+<style>
+  #ground { position: absolute; inset: 0; background: #cfcdc8; }
+  #time { position: absolute; left: 6px; top: 4px; font: 600 15px/1.2 ui-monospace, Menlo, monospace; color: #222; }
+</style>
+<div id="ground"></div>
+<canvas id="space"></canvas>
+<div id="time"></div>
+
+<script type="module">
+// The page scripts/actions-look.mjs looks at a take through (a code2film
+// scene): the take on the mannequin, the camera following its hips from a
+// fixed angle in front and to the side, over a grid so going and turning
+// show; the time in the corner. The tool calls take() for each take, then
+// draws its frames at fps 10 (frame f is the take at f / 10 s).
+import { stage, THREE } from 'code2film'
+import { mannequin } from 'code2film/figure.js'
+import { mocap } from 'code2film/mocap.js'
+
+export const film = { width: 220, height: 220, fps: 10, seconds: 900 }
+
+let s, sun, now = null
+const hero = mannequin(new THREE.MeshStandardMaterial({ color: 0xd9541e, roughness: 0.75 }), 'hero')
+const { bones } = hero
+const label = document.getElementById('time')
+const v = new THREE.Vector3()
+
+export async function setup(ctx) {
+  s = stage(ctx, { canvas: document.getElementById('space'), fov: 40 })
+  s.renderer.shadowMap.enabled = true
+  sun = new THREE.DirectionalLight(0xffffff, 1.6)
+  sun.castShadow = true
+  sun.shadow.mapSize.set(1024, 1024)
+  Object.assign(sun.shadow.camera, { left: -3, right: 3, top: 3, bottom: -3, near: 1, far: 30 })
+  s.scene.add(sun, sun.target)
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(400, 400), new THREE.MeshStandardMaterial({ color: 0xcfcdc8, roughness: 1 }))
+  floor.rotation.x = -Math.PI / 2
+  floor.receiveShadow = true
+  s.scene.add(floor)
+  const grid = new THREE.GridHelper(400, 400, 0x9c9a95, 0xb3b1ac)
+  grid.position.y = 0.002
+  s.scene.add(grid)
+  hero.root.traverse(o => { if (o.isMesh) o.castShadow = true })
+  s.scene.add(hero.root)
+
+  // The figure at rest: what heights are counted against
+  hero.stand()
+  hero.root.updateMatrixWorld(true)
+  const rest = { hips: bones.hips.getWorldPosition(v).y, head: bones.head.getWorldPosition(v).y, ankle: bones.leftFoot.getWorldPosition(v).y }
+
+  // Where its parts are at t of the take now loaded
+  const at = t => {
+    now.m.play(t)
+    hero.root.updateMatrixWorld(true)
+    const p = b => bones[b].getWorldPosition(new THREE.Vector3())
+    const facing = new THREE.Vector3(0, 0, 1).applyQuaternion(bones.hips.getWorldQuaternion(new THREE.Quaternion())).setY(0).normalize()
+    return { hips: p('hips'), head: p('head'), feet: [p('leftFoot'), p('rightFoot')], hands: [p('leftHand'), p('rightHand')], facing }
+  }
+
+  // Load a take ({ url, clip?, from?, to? }); the numbers measured at `times`, and its length
+  window.take = async ({ url, clip, from, to, times }) => {
+    // A new carrier each take: the last one's recording out of the figure
+    now?.m.dispose()
+    now = { m: await mocap(url, hero, { clip, ...(from !== undefined ? { from, to } : {}) }) }
+    const seconds = now.m.seconds
+    const yaw = d => Math.round((Math.atan2(d.x, d.z) * 180) / Math.PI)
+    let path = 0, last = null, turned = 0, lastYaw = null
+    for (let t = 0; t <= seconds; t += 0.1) {
+      const a = at(t)
+      if (last) path += Math.hypot(a.hips.x - last.x, a.hips.z - last.z)
+      const y = yaw(a.facing)
+      if (lastYaw !== null) turned += ((y - lastYaw + 540) % 360) - 180
+      last = a.hips; lastYaw = y
+    }
+    const start = at(0), end = at(seconds)
+    const rows = times.map(t => {
+      const a = at(t), b = at(Math.max(0, t - 0.25)), c = at(Math.min(seconds, t + 0.25))
+      const vel = c.hips.clone().sub(b.hips).setY(0).divideScalar(Math.min(seconds, t + 0.25) - Math.max(0, t - 0.25))
+      const speed = vel.length()
+      // Which way it goes against the way it faces
+      let way = 'still'
+      if (speed > 0.15) {
+        const rel = ((yaw(vel) - yaw(a.facing) + 540) % 360) - 180
+        way = Math.abs(rel) < 45 ? 'forwards' : Math.abs(rel) > 135 ? 'backwards' : rel > 0 ? 'sideways to its left' : 'sideways to its right'
+      }
+      const lowFoot = Math.min(a.feet[0].y, a.feet[1].y) - rest.ankle
+      const handUp = Math.max(a.hands[0].y, a.hands[1].y) - a.head.y
+      return {
+        t: Math.round(t * 10) / 10,
+        from_start: Math.round(Math.hypot(a.hips.x - start.hips.x, a.hips.z - start.hips.z) * 10) / 10,
+        facing: ((yaw(a.facing) - yaw(start.facing) + 540) % 360) - 180,
+        moving: way === 'still' ? 'in place' : `${way} ${speed.toFixed(1)} m/s`,
+        hips: Math.round((a.hips.y / rest.hips) * 100),
+        feet: lowFoot > 0.08 ? 'both off the ground' : 'on the ground',
+        hands: handUp > 0.05 ? 'a hand above the head' : ''
+      }
+    })
+    // Its end runs on into its start: hands and feet where they were about the hips, going the same way
+    const ends = (a, h) => [...a.feet, ...a.hands].map(p => p.clone().sub(h))
+    const s0 = ends(start, start.hips), s1 = ends(at(0.1), at(0.1).hips), e0 = ends(end, end.hips), e1 = ends(at(seconds - 0.1), at(seconds - 0.1).hips)
+    let off = 0, turn = 0
+    for (let i = 0; i < 4; i++) { off += s0[i].distanceTo(e0[i]); turn += s1[i].clone().sub(s0[i]).distanceTo(e0[i].clone().sub(e1[i])) }
+    const loop = off < 0.2 && turn < 0.12 && Math.abs(start.hips.y - end.hips.y) < 0.05
+    return { seconds, path: Math.round(path * 10) / 10, net: Math.round(Math.hypot(end.hips.x - start.hips.x, end.hips.z - start.hips.z) * 10) / 10, turned: Math.round(turned), loop, rows }
+  }
+}
+
+export function draw(t) {
+  if (!now) return s.render()
+  const time = Math.min(t, now.m.seconds)
+  now.m.play(time)
+  hero.root.updateMatrixWorld(true)
+  const h = bones.hips.getWorldPosition(v)
+  s.camera.position.set(h.x + 2.3, 1.45, h.z + 3.2)
+  s.camera.lookAt(h.x, 0.8, h.z)
+  sun.position.set(h.x - 4, 10, h.z + 5)
+  sun.target.position.set(h.x, 0, h.z)
+  label.textContent = `${time.toFixed(1)} s`
+  s.render()
+}
+</script>

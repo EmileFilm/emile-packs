@@ -1,0 +1,117 @@
+{
+  "id": "emile/100style-leanright",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "100STYLE · Lean Right",
+    "zh-CN": "100STYLE · 上身往另一边歪"
+  },
+  "description": {
+    "en": "One way of moving, walked, run and stood in: Normal motion upperbody tilted left",
+    "zh-CN": "一种走法，走、跑与站着的样子：上身往另一边歪"
+  },
+  "params": [],
+  "action": {
+    "format": "bvh",
+    "skeleton": "100style",
+    "clips": [
+      {
+        "id": "walk-forward",
+        "name": "LeanRight_FW",
+        "file": "walk-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Normal motion upperbody tilted left, walking forward",
+          "zh-CN": "上身往另一边歪，向前走"
+        }
+      },
+      {
+        "id": "walk-backward",
+        "name": "LeanRight_BW",
+        "file": "walk-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Normal motion upperbody tilted left, walking backward",
+          "zh-CN": "上身往另一边歪，倒着走"
+        }
+      },
+      {
+        "id": "walk-sideways",
+        "name": "LeanRight_SW",
+        "file": "walk-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Normal motion upperbody tilted left, walking sideways",
+          "zh-CN": "上身往另一边歪，横着走"
+        }
+      },
+      {
+        "id": "run-forward",
+        "name": "LeanRight_FR",
+        "file": "run-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Normal motion upperbody tilted left, running forward",
+          "zh-CN": "上身往另一边歪，向前跑"
+        }
+      },
+      {
+        "id": "run-backward",
+        "name": "LeanRight_BR",
+        "file": "run-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Normal motion upperbody tilted left, running backward",
+          "zh-CN": "上身往另一边歪，倒着跑"
+        }
+      },
+      {
+        "id": "run-sideways",
+        "name": "LeanRight_SR",
+        "file": "run-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Normal motion upperbody tilted left, running sideways",
+          "zh-CN": "上身往另一边歪，横着跑"
+        }
+      },
+      {
+        "id": "idle",
+        "name": "LeanRight_ID",
+        "file": "idle.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Normal motion upperbody tilted left, standing in place",
+          "zh-CN": "上身往另一边歪，原地站着"
+        }
+      },
+      {
+        "id": "changes",
+        "name": "LeanRight_TR1",
+        "file": "changes.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Normal motion upperbody tilted left, changing pace and direction",
+          "zh-CN": "上身往另一边歪，变速、转向"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The 100STYLE Dataset - Ian Mason",
+      "url": "https://www.ianxmason.com/100style/",
+      "licence": "CC-BY-4.0"
+    }
+  ],
+  "licence": "CC-BY-4.0",
+  "publisher": "emile"
+}

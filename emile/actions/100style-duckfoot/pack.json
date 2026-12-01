@@ -1,0 +1,117 @@
+{
+  "id": "emile/100style-duckfoot",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "100STYLE · Duck Foot",
+    "zh-CN": "100STYLE · 内八字"
+  },
+  "description": {
+    "en": "One way of moving, walked, run and stood in: Toes pointing inwards",
+    "zh-CN": "一种走法，走、跑与站着的样子：内八字"
+  },
+  "params": [],
+  "action": {
+    "format": "bvh",
+    "skeleton": "100style",
+    "clips": [
+      {
+        "id": "walk-forward",
+        "name": "DuckFoot_FW",
+        "file": "walk-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Toes pointing inwards, walking forward",
+          "zh-CN": "内八字，向前走"
+        }
+      },
+      {
+        "id": "walk-backward",
+        "name": "DuckFoot_BW",
+        "file": "walk-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Toes pointing inwards, walking backward",
+          "zh-CN": "内八字，倒着走"
+        }
+      },
+      {
+        "id": "walk-sideways",
+        "name": "DuckFoot_SW",
+        "file": "walk-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Toes pointing inwards, walking sideways",
+          "zh-CN": "内八字，横着走"
+        }
+      },
+      {
+        "id": "run-forward",
+        "name": "DuckFoot_FR",
+        "file": "run-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Toes pointing inwards, running forward",
+          "zh-CN": "内八字，向前跑"
+        }
+      },
+      {
+        "id": "run-backward",
+        "name": "DuckFoot_BR",
+        "file": "run-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Toes pointing inwards, running backward",
+          "zh-CN": "内八字，倒着跑"
+        }
+      },
+      {
+        "id": "run-sideways",
+        "name": "DuckFoot_SR",
+        "file": "run-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Toes pointing inwards, running sideways",
+          "zh-CN": "内八字，横着跑"
+        }
+      },
+      {
+        "id": "idle",
+        "name": "DuckFoot_ID",
+        "file": "idle.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Toes pointing inwards, standing in place",
+          "zh-CN": "内八字，原地站着"
+        }
+      },
+      {
+        "id": "changes",
+        "name": "DuckFoot_TR1",
+        "file": "changes.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Toes pointing inwards, changing pace and direction",
+          "zh-CN": "内八字，变速、转向"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The 100STYLE Dataset - Ian Mason",
+      "url": "https://www.ianxmason.com/100style/",
+      "licence": "CC-BY-4.0"
+    }
+  ],
+  "licence": "CC-BY-4.0",
+  "publisher": "emile"
+}

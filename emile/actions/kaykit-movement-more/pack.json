@@ -1,0 +1,150 @@
+{
+  "id": "emile/kaykit-movement-more",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "KayKit · crawl, sneak, dodge",
+    "zh-CN": "KayKit · 爬、潜行、闪避"
+  },
+  "description": {
+    "en": "Crawling, crouching, sneaking, strafing and dodges, in place",
+    "zh-CN": "爬、蹲行、潜行、横跑与闪避，原地"
+  },
+  "params": [],
+  "action": {
+    "format": "gltf",
+    "skeleton": "kaykit",
+    "file": "kaykit-movement-more.glb",
+    "clips": [
+      {
+        "id": "crawling",
+        "name": "Crawling",
+        "seconds": 1.067,
+        "loop": true,
+        "words": {
+          "en": "Crawls forward on hands and knees (in place)",
+          "zh-CN": "手脚着地向前爬（原地）"
+        }
+      },
+      {
+        "id": "crouching",
+        "name": "Crouching",
+        "seconds": 1.067,
+        "loop": true,
+        "words": {
+          "en": "Walks crouched (in place)",
+          "zh-CN": "蹲着走（原地）"
+        }
+      },
+      {
+        "id": "dodge-backward",
+        "name": "Dodge_Backward",
+        "seconds": 0.4,
+        "loop": false,
+        "words": {
+          "en": "Dodges quickly backward",
+          "zh-CN": "快速向后闪"
+        }
+      },
+      {
+        "id": "dodge-forward",
+        "name": "Dodge_Forward",
+        "seconds": 0.4,
+        "loop": false,
+        "words": {
+          "en": "Dodges quickly forward",
+          "zh-CN": "快速向前闪"
+        }
+      },
+      {
+        "id": "dodge-left",
+        "name": "Dodge_Left",
+        "seconds": 0.4,
+        "loop": false,
+        "words": {
+          "en": "Dodges quickly to the left",
+          "zh-CN": "快速向左闪"
+        }
+      },
+      {
+        "id": "dodge-right",
+        "name": "Dodge_Right",
+        "seconds": 0.4,
+        "loop": false,
+        "words": {
+          "en": "Dodges quickly to the right",
+          "zh-CN": "快速向右闪"
+        }
+      },
+      {
+        "id": "running-holdingbow",
+        "name": "Running_HoldingBow",
+        "seconds": 0.8,
+        "loop": true,
+        "words": {
+          "en": "Runs holding a bow (in place)",
+          "zh-CN": "拿着弓跑（原地）"
+        }
+      },
+      {
+        "id": "running-holdingrifle",
+        "name": "Running_HoldingRifle",
+        "seconds": 0.8,
+        "loop": true,
+        "words": {
+          "en": "Runs holding a rifle (in place)",
+          "zh-CN": "端着步枪跑（原地）"
+        }
+      },
+      {
+        "id": "running-strafe-left",
+        "name": "Running_Strafe_Left",
+        "seconds": 0.8,
+        "loop": true,
+        "words": {
+          "en": "Runs sideways to the left (in place)",
+          "zh-CN": "向左横着跑（原地）"
+        }
+      },
+      {
+        "id": "running-strafe-right",
+        "name": "Running_Strafe_Right",
+        "seconds": 0.8,
+        "loop": true,
+        "words": {
+          "en": "Runs sideways to the right (in place)",
+          "zh-CN": "向右横着跑（原地）"
+        }
+      },
+      {
+        "id": "sneaking",
+        "name": "Sneaking",
+        "seconds": 2.133,
+        "loop": true,
+        "words": {
+          "en": "Sneaks forward on tiptoe (in place)",
+          "zh-CN": "踮着脚偷偷走（原地）"
+        }
+      },
+      {
+        "id": "walking-backwards",
+        "name": "Walking_Backwards",
+        "seconds": 1.067,
+        "loop": true,
+        "words": {
+          "en": "Walks backward (in place)",
+          "zh-CN": "向后倒着走（原地）"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kay Lousberg, KayKit: Character Animations 1.1",
+      "url": "https://kaylousberg.itch.io/kaykit-character-animations",
+      "licence": "CC0-1.0"
+    }
+  ],
+  "licence": "CC0-1.0",
+  "publisher": "emile"
+}

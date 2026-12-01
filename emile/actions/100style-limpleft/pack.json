@@ -1,0 +1,117 @@
+{
+  "id": "emile/100style-limpleft",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "100STYLE · Limp Left",
+    "zh-CN": "100STYLE · 左腿僵直，一瘸一拐"
+  },
+  "description": {
+    "en": "One way of moving, walked, run and stood in: Keep left leg straight and limp",
+    "zh-CN": "一种走法，走、跑与站着的样子：左腿僵直，一瘸一拐"
+  },
+  "params": [],
+  "action": {
+    "format": "bvh",
+    "skeleton": "100style",
+    "clips": [
+      {
+        "id": "walk-forward",
+        "name": "LimpLeft_FW",
+        "file": "walk-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Keep left leg straight and limp, walking forward",
+          "zh-CN": "左腿僵直，一瘸一拐，向前走"
+        }
+      },
+      {
+        "id": "walk-backward",
+        "name": "LimpLeft_BW",
+        "file": "walk-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Keep left leg straight and limp, walking backward",
+          "zh-CN": "左腿僵直，一瘸一拐，倒着走"
+        }
+      },
+      {
+        "id": "walk-sideways",
+        "name": "LimpLeft_SW",
+        "file": "walk-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Keep left leg straight and limp, walking sideways",
+          "zh-CN": "左腿僵直，一瘸一拐，横着走"
+        }
+      },
+      {
+        "id": "run-forward",
+        "name": "LimpLeft_FR",
+        "file": "run-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Keep left leg straight and limp, running forward",
+          "zh-CN": "左腿僵直，一瘸一拐，向前跑"
+        }
+      },
+      {
+        "id": "run-backward",
+        "name": "LimpLeft_BR",
+        "file": "run-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Keep left leg straight and limp, running backward",
+          "zh-CN": "左腿僵直，一瘸一拐，倒着跑"
+        }
+      },
+      {
+        "id": "run-sideways",
+        "name": "LimpLeft_SR",
+        "file": "run-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Keep left leg straight and limp, running sideways",
+          "zh-CN": "左腿僵直，一瘸一拐，横着跑"
+        }
+      },
+      {
+        "id": "idle",
+        "name": "LimpLeft_ID",
+        "file": "idle.bvh",
+        "seconds": 11.767,
+        "loop": false,
+        "words": {
+          "en": "Keep left leg straight and limp, standing in place",
+          "zh-CN": "左腿僵直，一瘸一拐，原地站着"
+        }
+      },
+      {
+        "id": "changes",
+        "name": "LimpLeft_TR1",
+        "file": "changes.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Keep left leg straight and limp, changing pace and direction",
+          "zh-CN": "左腿僵直，一瘸一拐，变速、转向"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The 100STYLE Dataset - Ian Mason",
+      "url": "https://www.ianxmason.com/100style/",
+      "licence": "CC-BY-4.0"
+    }
+  ],
+  "licence": "CC-BY-4.0",
+  "publisher": "emile"
+}

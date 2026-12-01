@@ -1,0 +1,180 @@
+{
+  "id": "emile/kaykit-large-melee",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "KayKit · heavy figure, combat",
+    "zh-CN": "KayKit · 壮汉 · 近战"
+  },
+  "description": {
+    "en": "A heavy figure swinging, slamming, punching and blocking",
+    "zh-CN": "壮汉的砍、砸、拳与格挡"
+  },
+  "params": [],
+  "action": {
+    "format": "gltf",
+    "skeleton": "kaykit",
+    "file": "kaykit-large-melee.glb",
+    "clips": [
+      {
+        "id": "melee-1h-slash",
+        "name": "Melee_1H_Slash",
+        "seconds": 1.567,
+        "loop": false,
+        "words": {
+          "en": "Slashes with a one-handed weapon",
+          "zh-CN": "单手武器砍"
+        }
+      },
+      {
+        "id": "melee-1h-stab",
+        "name": "Melee_1H_Stab",
+        "seconds": 1.4,
+        "loop": false,
+        "words": {
+          "en": "Stabs with a one-handed weapon",
+          "zh-CN": "单手武器刺"
+        }
+      },
+      {
+        "id": "melee-2h-attack",
+        "name": "Melee_2H_Attack",
+        "seconds": 1.333,
+        "loop": false,
+        "words": {
+          "en": "Swings a two-handed weapon",
+          "zh-CN": "抡双手武器"
+        }
+      },
+      {
+        "id": "melee-2h-idle",
+        "name": "Melee_2H_Idle",
+        "seconds": 1.567,
+        "loop": true,
+        "words": {
+          "en": "Stands holding a two-handed weapon ready",
+          "zh-CN": "双手持武器站着待命"
+        }
+      },
+      {
+        "id": "melee-2h-slam",
+        "name": "Melee_2H_Slam",
+        "seconds": 2.833,
+        "loop": false,
+        "words": {
+          "en": "Slams a two-handed weapon into the ground",
+          "zh-CN": "双手武器砸向地面"
+        }
+      },
+      {
+        "id": "melee-block",
+        "name": "Melee_Block",
+        "seconds": 1.067,
+        "loop": false,
+        "words": {
+          "en": "Raises a guard to block",
+          "zh-CN": "举起格挡"
+        }
+      },
+      {
+        "id": "melee-block-attack",
+        "name": "Melee_Block_Attack",
+        "seconds": 1.033,
+        "loop": false,
+        "words": {
+          "en": "Blocks, then strikes back",
+          "zh-CN": "先格挡再反击"
+        }
+      },
+      {
+        "id": "melee-block-hit",
+        "name": "Melee_Block_Hit",
+        "seconds": 0.667,
+        "loop": false,
+        "words": {
+          "en": "Blocks a blow and is pushed back",
+          "zh-CN": "挡住一击，被推后"
+        }
+      },
+      {
+        "id": "melee-blocking",
+        "name": "Melee_Blocking",
+        "seconds": 1.067,
+        "loop": true,
+        "words": {
+          "en": "Holds a block, guard up",
+          "zh-CN": "一直举着格挡"
+        }
+      },
+      {
+        "id": "melee-dualwield-slash",
+        "name": "Melee_Dualwield_Slash",
+        "seconds": 1.033,
+        "loop": false,
+        "words": {
+          "en": "Slashes with a weapon in each hand",
+          "zh-CN": "双手各持武器砍"
+        }
+      },
+      {
+        "id": "melee-dualwield-slashcombo",
+        "name": "Melee_Dualwield_SlashCombo",
+        "seconds": 1.6,
+        "loop": false,
+        "words": {
+          "en": "A combo of slashes with a weapon in each hand",
+          "zh-CN": "双手各持武器连砍"
+        }
+      },
+      {
+        "id": "melee-unarmed-idle",
+        "name": "Melee_Unarmed_Idle",
+        "seconds": 1.067,
+        "loop": true,
+        "words": {
+          "en": "Stands in a fighting stance, fists up",
+          "zh-CN": "摆出格斗架势，举着拳"
+        }
+      },
+      {
+        "id": "melee-unarmed-kick",
+        "name": "Melee_Unarmed_Kick",
+        "seconds": 1.7,
+        "loop": false,
+        "words": {
+          "en": "Kicks, heavy",
+          "zh-CN": "重重地踢一脚"
+        }
+      },
+      {
+        "id": "melee-unarmed-punch",
+        "name": "Melee_Unarmed_Punch",
+        "seconds": 1.233,
+        "loop": false,
+        "words": {
+          "en": "Punches, heavy",
+          "zh-CN": "重重地打一拳"
+        }
+      },
+      {
+        "id": "melee-unarmed-smash",
+        "name": "Melee_Unarmed_Smash",
+        "seconds": 3.467,
+        "loop": false,
+        "words": {
+          "en": "Smashes down with both fists",
+          "zh-CN": "双拳向下猛砸"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kay Lousberg, KayKit: Character Animations 1.1",
+      "url": "https://kaylousberg.itch.io/kaykit-character-animations",
+      "licence": "CC0-1.0"
+    }
+  ],
+  "licence": "CC0-1.0",
+  "publisher": "emile"
+}

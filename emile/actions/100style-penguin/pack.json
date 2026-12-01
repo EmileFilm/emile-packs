@@ -1,0 +1,117 @@
+{
+  "id": "emile/100style-penguin",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "100STYLE · Penguin",
+    "zh-CN": "100STYLE · 两脚并拢，像企鹅一样摇摆"
+  },
+  "description": {
+    "en": "One way of moving, walked, run and stood in: Waddle with feet close together",
+    "zh-CN": "一种走法，走、跑与站着的样子：两脚并拢，像企鹅一样摇摆"
+  },
+  "params": [],
+  "action": {
+    "format": "bvh",
+    "skeleton": "100style",
+    "clips": [
+      {
+        "id": "walk-forward",
+        "name": "Penguin_FW",
+        "file": "walk-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Waddle with feet close together, walking forward",
+          "zh-CN": "两脚并拢，像企鹅一样摇摆，向前走"
+        }
+      },
+      {
+        "id": "walk-backward",
+        "name": "Penguin_BW",
+        "file": "walk-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Waddle with feet close together, walking backward",
+          "zh-CN": "两脚并拢，像企鹅一样摇摆，倒着走"
+        }
+      },
+      {
+        "id": "walk-sideways",
+        "name": "Penguin_SW",
+        "file": "walk-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Waddle with feet close together, walking sideways",
+          "zh-CN": "两脚并拢，像企鹅一样摇摆，横着走"
+        }
+      },
+      {
+        "id": "run-forward",
+        "name": "Penguin_FR",
+        "file": "run-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Waddle with feet close together, running forward",
+          "zh-CN": "两脚并拢，像企鹅一样摇摆，向前跑"
+        }
+      },
+      {
+        "id": "run-backward",
+        "name": "Penguin_BR",
+        "file": "run-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Waddle with feet close together, running backward",
+          "zh-CN": "两脚并拢，像企鹅一样摇摆，倒着跑"
+        }
+      },
+      {
+        "id": "run-sideways",
+        "name": "Penguin_SR",
+        "file": "run-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Waddle with feet close together, running sideways",
+          "zh-CN": "两脚并拢，像企鹅一样摇摆，横着跑"
+        }
+      },
+      {
+        "id": "idle",
+        "name": "Penguin_ID",
+        "file": "idle.bvh",
+        "seconds": 11.334,
+        "loop": false,
+        "words": {
+          "en": "Waddle with feet close together, standing in place",
+          "zh-CN": "两脚并拢，像企鹅一样摇摆，原地站着"
+        }
+      },
+      {
+        "id": "changes",
+        "name": "Penguin_TR1",
+        "file": "changes.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Waddle with feet close together, changing pace and direction",
+          "zh-CN": "两脚并拢，像企鹅一样摇摆，变速、转向"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The 100STYLE Dataset - Ian Mason",
+      "url": "https://www.ianxmason.com/100style/",
+      "licence": "CC-BY-4.0"
+    }
+  ],
+  "licence": "CC-BY-4.0",
+  "publisher": "emile"
+}

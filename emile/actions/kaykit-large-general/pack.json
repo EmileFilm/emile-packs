@@ -1,0 +1,70 @@
+{
+  "id": "emile/kaykit-large-general",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "KayKit · heavy figure, reactions",
+    "zh-CN": "KayKit · 壮汉 · 反应"
+  },
+  "description": {
+    "en": "A heavy, broad figure standing, getting hit and falling",
+    "zh-CN": "壮硕的身材：站着、挨打、倒下"
+  },
+  "params": [],
+  "action": {
+    "format": "gltf",
+    "skeleton": "kaykit",
+    "file": "kaykit-large-general.glb",
+    "clips": [
+      {
+        "id": "death-a",
+        "name": "Death_A",
+        "seconds": 1.667,
+        "loop": false,
+        "words": {
+          "en": "Falls down dead",
+          "zh-CN": "倒下死去"
+        }
+      },
+      {
+        "id": "hit-a",
+        "name": "Hit_A",
+        "seconds": 0.7,
+        "loop": false,
+        "words": {
+          "en": "Flinches from a hit",
+          "zh-CN": "被打中一缩"
+        }
+      },
+      {
+        "id": "idle-a",
+        "name": "Idle_A",
+        "seconds": 1.967,
+        "loop": true,
+        "words": {
+          "en": "Stands, breathing",
+          "zh-CN": "站着，呼吸"
+        }
+      },
+      {
+        "id": "idle-b",
+        "name": "Idle_B",
+        "seconds": 6,
+        "loop": true,
+        "words": {
+          "en": "Stands and looks around",
+          "zh-CN": "站着左右看"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kay Lousberg, KayKit: Character Animations 1.1",
+      "url": "https://kaylousberg.itch.io/kaykit-character-animations",
+      "licence": "CC0-1.0"
+    }
+  ],
+  "licence": "CC0-1.0",
+  "publisher": "emile"
+}

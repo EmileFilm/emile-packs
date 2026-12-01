@@ -1,0 +1,128 @@
+{
+  "id": "emile/100style-bouncyright",
+  "kind": "action",
+  "version": "1.0.0",
+  "title": {
+    "en": "100STYLE · Bouncy Right",
+    "zh-CN": "100STYLE · 左脚正常，右脚弹起"
+  },
+  "description": {
+    "en": "One way of moving, walked, run and stood in: Step normally with left foot but spring off right foot",
+    "zh-CN": "一种走法，走、跑与站着的样子：左脚正常，右脚弹起"
+  },
+  "params": [],
+  "action": {
+    "format": "bvh",
+    "skeleton": "100style",
+    "clips": [
+      {
+        "id": "walk-forward",
+        "name": "BouncyRight_FW",
+        "file": "walk-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Step normally with left foot but spring off right foot, walking forward",
+          "zh-CN": "左脚正常，右脚弹起，向前走"
+        }
+      },
+      {
+        "id": "walk-backward",
+        "name": "BouncyRight_BW",
+        "file": "walk-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Step normally with left foot but spring off right foot, walking backward",
+          "zh-CN": "左脚正常，右脚弹起，倒着走"
+        }
+      },
+      {
+        "id": "walk-sideways",
+        "name": "BouncyRight_SW",
+        "file": "walk-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Step normally with left foot but spring off right foot, walking sideways",
+          "zh-CN": "左脚正常，右脚弹起，横着走"
+        }
+      },
+      {
+        "id": "run-forward",
+        "name": "BouncyRight_FR",
+        "file": "run-forward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Step normally with left foot but spring off right foot, running forward",
+          "zh-CN": "左脚正常，右脚弹起，向前跑"
+        }
+      },
+      {
+        "id": "run-backward",
+        "name": "BouncyRight_BR",
+        "file": "run-backward.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Step normally with left foot but spring off right foot, running backward",
+          "zh-CN": "左脚正常，右脚弹起，倒着跑"
+        }
+      },
+      {
+        "id": "run-sideways",
+        "name": "BouncyRight_SR",
+        "file": "run-sideways.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Step normally with left foot but spring off right foot, running sideways",
+          "zh-CN": "左脚正常，右脚弹起，横着跑"
+        }
+      },
+      {
+        "id": "idle",
+        "name": "BouncyRight_ID",
+        "file": "idle.bvh",
+        "seconds": 9.3,
+        "loop": false,
+        "words": {
+          "en": "Step normally with left foot but spring off right foot, standing in place",
+          "zh-CN": "左脚正常，右脚弹起，原地站着"
+        }
+      },
+      {
+        "id": "changes",
+        "name": "BouncyRight_TR1",
+        "file": "changes.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Step normally with left foot but spring off right foot, changing pace and direction",
+          "zh-CN": "左脚正常，右脚弹起，变速、转向"
+        }
+      },
+      {
+        "id": "changes-2",
+        "name": "BouncyRight_TR2",
+        "file": "changes-2.bvh",
+        "seconds": 12,
+        "loop": false,
+        "words": {
+          "en": "Step normally with left foot but spring off right foot, changing pace and direction, again",
+          "zh-CN": "左脚正常，右脚弹起，再一次变速、转向"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The 100STYLE Dataset - Ian Mason",
+      "url": "https://www.ianxmason.com/100style/",
+      "licence": "CC-BY-4.0"
+    }
+  ],
+  "licence": "CC-BY-4.0",
+  "publisher": "emile"
+}
